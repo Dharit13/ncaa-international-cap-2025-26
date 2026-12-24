@@ -1,0 +1,4 @@
+scenario,teams,teams_over,pct_teams,listings,places_over,pct_listings
+Indoor track left out,1295,513.0,39.61,35843,1897.0,5.29
+"Indoor track left out, unknown origins counted as international",1295,546.0,42.16,35843,2300.0,6.42
+All teams,1423,567.0,39.85,40949,2109.0,5.15

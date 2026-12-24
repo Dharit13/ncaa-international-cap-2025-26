@@ -1,0 +1,21 @@
+scenario,teams,teams_over,pct_teams,places_over,D1_teams,D1_over,D1_places_over,D2_teams,D2_over,D2_places_over,D3_teams,D3_over,D3_places_over
+Main: known foreign hometowns,19442,3615.0,18.59,15274.0,6781,2202.0,8727.0,4707,1001.0,4951.0,7954,412.0,1596.0
+Unknown origins counted as international,19442,4400.0,22.63,21471.0,6781,2519.0,11858.0,4707,1173.0,6197.0,7954,708.0,3416.0
+"Unknown origins filled at the usual rate for the division, sport and gender",19442,3699.2,19.03,15651.08,6781,2256.48,8949.24,4707,1016.71,5062.27,7954,426.01,1639.56
+Weak lists removed,16449,2884.0,17.53,12589.0,5244,1664.0,6757.0,4160,858.0,4394.0,7045,362.0,1438.0
+Indoor track left out,17812,3449.0,19.36,14573.0,6161,2075.0,8212.0,4323,967.0,4776.0,7328,407.0,1585.0
+"Cross country, indoor and outdoor track as one team",16115,3259.0,20.22,14039.0,5556,1944.0,7840.0,3880,916.0,4623.0,6679,399.0,1576.0
+"Lists with no confirmed season given the average result of the others in the division, sport and gender",19442,3579.05,18.41,15214.22,6781,2166.87,8663.1,4707,1005.73,4974.0,7954,406.46,1577.12
+0% of foreign-hometown athletes exempt,19442,3615.0,18.59,15274.0,6781,2202.0,8727.0,4707,1001.0,4951.0,7954,412.0,1596.0
+10% of foreign-hometown athletes exempt,19442,3297.04,16.96,12647.03,6781,2005.96,7184.99,4707,927.75,4148.17,7954,363.33,1313.87
+20% of foreign-hometown athletes exempt,19442,2949.58,15.17,10157.87,6781,1787.73,5734.15,4707,848.22,3375.22,7954,313.62,1048.5
+30% of foreign-hometown athletes exempt,19442,2567.69,13.21,7840.77,6781,1546.48,4397.61,4707,757.83,2640.51,7954,263.38,802.65
+50% of foreign-hometown athletes exempt,19442,1699.74,8.74,3894.4,6781,1004.8,2170.02,4707,532.66,1341.2,7954,162.28,383.18
+"Exploratory: exempt share matched to NCAA demographics, 2025-26",19442,1752.67,9.01,4119.05,6781,1178.74,2834.99,4707,379.53,778.66,7954,194.4,505.39
+"Exploratory: exempt share matched to NCAA demographics, 2024-25",19442,1793.67,9.23,4326.65,6781,1154.17,2821.64,4707,474.71,1113.21,7954,164.79,391.8
+"Exploratory: exempt share matched to NCAA demographics, 2022-23",19442,2111.8,10.86,5938.54,6781,1301.34,3467.84,4707,664.08,2108.98,7954,146.38,361.72
+"Sensitivity: public file as it is, its own origin column, no exclusions",19603,3781.0,19.29,16271.0,6842,2250.0,9010.0,4740,1069.0,5460.0,8021,462.0,1801.0
+"Sensitivity: main count, no school left out",19595,3632.0,18.54,15501.0,6858,2202.0,8727.0,4738,1018.0,5178.0,7999,412.0,1596.0
+"Sensitivity: corrected build as it is, analysis_origin column, no exclusions",19847,3557.0,17.92,14796.0,6920,2173.0,8396.0,4806,993.0,4936.0,8121,391.0,1464.0
+"Sensitivity: corrected build as it is, origin column, no exclusions",19847,3715.0,18.72,15935.0,6920,2238.0,8919.0,4806,1050.0,5365.0,8121,427.0,1651.0
+"Sensitivity: corrected build, same rules and exclusions",19689,3644.0,18.51,15378.0,6843,2220.0,8787.0,4771,1007.0,4976.0,8075,417.0,1615.0

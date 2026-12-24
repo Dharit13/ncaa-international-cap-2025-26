@@ -1,0 +1,667 @@
+school,sport,gender,why,listed_before,foreign_hometowns_before,unknown_hometowns_before,limit_before,places_over_on_hometown_count_before,over_on_hometown_count_before,listed_now,foreign_hometowns_now,unknown_hometowns_now,limit_now,places_over_on_hometown_count_now,over_on_hometown_count_now
+Abilene Christian,golf,Men,read again,7,2,0,1,1,True,10,3,0,2,1,True
+Air Force,basketball,Men,replaced from a file,,,,,,,,,,,,
+Air Force,tennis,Men,read again,,,,,,,,,,,,
+Alabama,tennis,Men,read again,10,7,0,2,5,True,8,7,0,1,6,True
+Alaska Anchorage,track_indoor,Men,read again,39,4,0,7,0,False,39,4,0,7,0,False
+Alaska Anchorage,track_outdoor,Men,read again,39,4,0,7,0,False,39,4,0,7,0,False
+Albany State,tennis,Women,read again,6,1,1,1,0,False,6,1,1,1,0,False
+Albion,golf,Men,read again,15,1,0,3,0,False,11,1,0,2,0,False
+Albion,golf,Women,read again,10,0,0,2,0,False,10,0,0,2,0,False
+Albion,tennis,Men,read again,12,0,0,2,0,False,13,0,0,2,0,False
+Albion,tennis,Women,read again,11,0,0,2,0,False,11,0,0,2,0,False
+Alfred,skiing,Men,read again,4,0,0,1,0,False,4,0,0,1,0,False
+American,track_indoor,Men,2026-27 athletes taken out,26,1,0,5,0,False,21,1,0,4,0,False
+American,track_indoor,Women,2026-27 athletes taken out,30,0,0,6,0,False,26,0,0,5,0,False
+American,track_outdoor,Men,2026-27 athletes taken out,26,1,0,5,0,False,21,1,0,4,0,False
+American,track_outdoor,Women,2026-27 athletes taken out,30,0,0,6,0,False,26,0,0,5,0,False
+Arizona,golf,Men,read again,9,6,0,1,5,True,9,5,0,1,4,True
+Arizona St.,baseball,Men,read again,41,0,0,8,0,False,41,0,0,8,0,False
+Arizona St.,golf,Women,read again,7,6,0,1,5,True,7,7,0,1,6,True
+Arizona St.,softball,Women,read again,23,0,0,4,0,False,23,0,0,4,0,False
+Arizona St.,swimming,Men,read again,29,8,0,5,3,True,29,8,0,5,3,True
+Arizona St.,swimming,Women,read again,29,12,1,5,7,True,29,12,0,5,7,True
+Arizona St.,water_polo,Women,read again,23,15,0,4,11,True,23,15,0,4,11,True
+Arkansas,baseball,Men,read again,39,0,0,7,0,False,39,0,0,7,0,False
+Arkansas,softball,Women,read again,24,0,0,4,0,False,24,0,0,4,0,False
+Arkansas,swimming,Women,read again,27,7,0,5,2,True,27,7,0,5,2,True
+Arkansas,track_indoor,Men,read again,43,11,0,8,3,True,43,11,0,8,3,True
+Arkansas,track_indoor,Women,read again,40,8,0,8,0,False,40,8,0,8,0,False
+Arkansas,track_outdoor,Men,read again,43,11,0,8,3,True,43,11,0,8,3,True
+Arkansas,track_outdoor,Women,read again,40,8,0,8,0,False,40,8,0,8,0,False
+Arkansas St.,track_indoor,Men,read again,44,4,1,8,0,False,44,4,1,8,0,False
+Arkansas St.,track_indoor,Women,read again,40,5,0,8,0,False,40,5,0,8,0,False
+Arkansas St.,track_outdoor,Men,read again,44,4,1,8,0,False,44,4,1,8,0,False
+Arkansas St.,track_outdoor,Women,read again,40,5,0,8,0,False,40,5,0,8,0,False
+Army West Point,golf,Men,read again,,,,,,,,,,,,
+Asbury,tennis,Men,read again,11,10,0,2,8,True,10,8,0,2,6,True
+Asbury,tennis,Women,read again,8,2,0,1,1,True,9,2,0,1,1,True
+Auburn,baseball,Men,read again,39,1,0,7,0,False,39,1,0,7,0,False
+Auburn,golf,Men,read again,9,0,0,1,0,False,9,0,0,1,0,False
+Auburn,golf,Women,read again,10,4,0,2,2,True,11,5,0,2,3,True
+Auburn,tennis,Men,read again,9,6,0,1,5,True,10,6,0,2,4,True
+Auburn,tennis,Women,read again,9,5,0,1,4,True,11,7,0,2,5,True
+BYU,baseball,Men,read again,36,0,0,7,0,False,36,0,0,7,0,False
+BYU,golf,Men,read again,8,2,0,1,1,True,8,2,0,1,1,True
+BYU,golf,Women,read again,10,2,0,2,0,False,10,2,0,2,0,False
+BYU,gymnastics,Women,read again,21,0,0,4,0,False,21,0,0,4,0,False
+BYU,softball,Women,read again,21,0,0,4,0,False,21,0,0,4,0,False
+BYU,tennis,Men,read again,11,0,0,2,0,False,11,0,0,2,0,False
+BYU,tennis,Women,read again,8,3,0,1,2,True,8,3,0,1,2,True
+BYU,track_indoor,Men,read again,50,0,1,10,0,False,50,0,0,10,0,False
+BYU,track_outdoor,Men,read again,50,0,1,10,0,False,50,0,0,10,0,False
+BYU,volleyball,Men,read again,18,1,0,3,0,False,18,1,0,3,0,False
+Ball St.,golf,Women,read again,8,1,0,1,0,False,9,4,0,1,3,True
+Barton,tennis,Men,read again,7,5,0,1,4,True,7,5,0,1,4,True
+Barton,tennis,Women,read again,8,8,0,1,7,True,8,8,0,1,7,True
+Bates College,skiing,Men,read again,9,0,0,1,0,False,9,0,0,1,0,False
+Bates College,skiing,Women,read again,10,0,0,2,0,False,10,0,0,2,0,False
+Baylor,golf,Men,read again,5,0,0,1,0,False,9,1,0,1,0,False
+Baylor,tennis,Women,read again,9,7,0,1,6,True,10,8,0,2,6,True
+Bellarmine,tennis,Men,read again,5,4,0,1,3,True,8,5,0,1,4,True
+Belmont,golf,Men,read again,6,0,0,1,0,False,9,0,0,1,0,False
+Belmont,golf,Women,read again,9,0,0,1,0,False,9,0,0,1,0,False
+Bemidji State,tennis,Women,read again,10,5,0,2,3,True,10,5,0,2,3,True
+Benedict,tennis,Men,read again,6,2,0,1,1,True,6,2,0,1,1,True
+Benedict,tennis,Women,read again,5,3,0,1,2,True,5,3,0,1,2,True
+Biola,tennis,Men,read again,12,6,0,2,4,True,12,6,0,2,4,True
+Biola,tennis,Women,read again,8,5,0,1,4,True,8,5,0,1,4,True
+Black Hills State,golf,Women,read again,7,0,0,1,0,False,8,0,0,1,0,False
+Boston College,tennis,Men,read again,13,6,0,2,4,True,12,3,0,2,1,True
+Boston College,tennis,Women,read again,7,1,0,1,0,False,10,0,0,2,0,False
+Bowie State,tennis,Women,read again,6,0,0,1,0,False,6,0,0,1,0,False
+Bradley,golf,Men,read again,8,0,0,1,0,False,7,0,0,1,0,False
+Bradley,golf,Women,read again,7,0,2,1,0,False,8,0,0,1,0,False
+Bridgewater VA,equestrian,Women,read again,8,2,0,1,1,True,8,2,0,1,1,True
+Brown,golf,Men,no 2025-26 page found,11,1,0,2,0,False,11,1,0,2,0,False
+Brown,golf,Women,no 2025-26 page found,7,2,0,1,1,True,7,2,0,1,1,True
+Brown,tennis,Men,read again,12,3,0,2,1,True,11,1,0,2,0,False
+Bucknell,tennis,Women,read again,10,1,0,2,0,False,10,0,0,2,0,False
+Buena Vista,golf,Men,read again,12,0,0,2,0,False,13,0,0,2,0,False
+Buena Vista,golf,Women,read again,11,0,0,2,0,False,10,0,0,2,0,False
+Buena Vista,stunt,Women,read again,19,0,2,3,0,False,19,0,2,3,0,False
+Buena Vista,tennis,Men,read again,14,0,0,2,0,False,10,0,0,2,0,False
+Buena Vista,tennis,Women,read again,13,0,0,2,0,False,11,0,0,2,0,False
+Buffalo,tennis,Men,read again,8,8,0,1,7,True,8,8,0,1,7,True
+Butler,golf,Men,read again,9,0,0,1,0,False,8,2,0,1,1,True
+Butler,golf,Women,read again,9,0,0,1,0,False,8,0,0,1,0,False
+Butler,tennis,Men,read again,9,1,0,1,0,False,9,1,0,1,0,False
+Butler,tennis,Women,read again,9,1,0,1,0,False,10,1,0,2,0,False
+CSU Bakersfield,track_indoor,Women,read again,23,1,2,4,0,False,23,1,2,4,0,False
+CSU Bakersfield,track_outdoor,Men,read again,19,0,6,3,0,False,19,0,7,3,0,False
+CSU Bakersfield,track_outdoor,Women,read again,23,1,2,4,0,False,23,1,2,4,0,False
+Cal Poly,golf,Women,read again,6,1,0,1,0,False,7,1,0,1,0,False
+Cal Poly,tennis,Women,read again,7,3,0,1,2,True,11,3,0,2,1,True
+Campbell,golf,Women,read again,8,8,0,1,7,True,8,8,0,1,7,True
+Case Western Reserve,tennis,Men,read again,25,0,0,5,0,False,25,0,0,5,0,False
+Case Western Reserve,tennis,Women,read again,16,0,1,3,0,False,16,0,0,3,0,False
+Central Ark.,golf,Women,read again,8,6,0,1,5,True,10,5,0,2,3,True
+Central Conn. St.,basketball,Men,hometowns can be read now,16,0,16,3,,,16,1,0,3,0,False
+Central Oklahoma,golf,Women,read again,7,1,0,1,0,False,8,1,0,1,0,False
+Chaminade,tennis,Women,read again,7,0,0,1,0,False,7,0,0,1,0,False
+Charleston So.,golf,Men,read again,6,3,0,1,2,True,10,6,0,2,4,True
+Charleston So.,tennis,Women,read again,7,6,0,1,5,True,6,5,0,1,4,True
+Charlotte,tennis,Men,read again,10,7,0,2,5,True,10,8,0,2,6,True
+Charlotte,tennis,Women,read again,7,6,1,1,5,True,8,6,1,1,5,True
+Christopher Newport,golf,Men,read again,11,0,4,2,0,False,12,0,0,2,0,False
+Christopher Newport,tennis,Men,read again,14,0,6,2,0,False,12,0,0,2,0,False
+Cincinnati,baseball,Men,read again,38,1,0,7,0,False,38,1,0,7,0,False
+Cincinnati,lacrosse,Women,read again,36,0,36,7,,,36,0,0,7,0,False
+Cincinnati,tennis,Women,read again,9,0,9,1,,,9,4,0,1,3,True
+Clarkson,skiing,Men,read again,14,3,0,2,1,True,14,3,0,2,1,True
+Clarkson,skiing,Women,read again,10,0,0,2,0,False,10,0,0,2,0,False
+Clemson,baseball,Men,read again,40,0,0,8,0,False,40,0,0,8,0,False
+Clemson,golf,Men,read again,9,4,0,1,3,True,9,4,0,1,3,True
+Clemson,golf,Women,read again,9,3,1,1,2,True,9,4,0,1,3,True
+Clemson,lacrosse,Women,read again,35,0,35,7,,,36,0,0,7,0,False
+Clemson,softball,Women,read again,26,0,1,5,0,False,24,0,0,4,0,False
+Clemson,tennis,Women,read again,10,6,2,2,4,True,10,7,0,2,5,True
+Cleveland St.,golf,Men,read again,6,0,0,1,0,False,7,0,0,1,0,False
+Col. of Charleston,golf,Women,read again,9,4,0,1,3,True,9,4,0,1,3,True
+Col. of Charleston,tennis,Men,read again,6,3,0,1,2,True,10,7,0,2,5,True
+Col. of Charleston,tennis,Women,read again,11,1,1,2,0,False,11,0,1,2,0,False
+Colorado,golf,Men,read again,9,0,0,1,0,False,8,1,0,1,0,False
+Colorado,golf,Women,read again,9,4,0,1,3,True,7,3,0,1,2,True
+Colorado School of Mines,golf,Men,read again,12,3,0,2,1,True,15,2,0,3,0,False
+Colorado St.,basketball,Women,read again,13,2,0,2,0,False,14,1,0,2,0,False
+Colorado St.,golf,Women,read again,9,3,0,1,2,True,7,4,0,1,3,True
+Concordia Chicago,tennis,Men,read again,11,0,0,2,0,False,11,0,0,2,0,False
+Concordia Chicago,tennis,Women,read again,10,0,0,2,0,False,10,0,0,2,0,False
+Concordia Irvine,tennis,Women,read again,6,1,0,1,0,False,6,1,0,1,0,False
+Converse,golf,Women,read again,11,1,0,2,0,False,9,1,0,1,0,False
+Coppin St.,golf,Men,no 2025-26 page found,4,3,0,1,2,True,4,3,0,1,2,True
+Coppin St.,golf,Women,no 2025-26 page found,3,0,0,1,0,False,3,0,0,1,0,False
+Cornell,tennis,Women,read again,6,1,0,1,0,False,9,1,0,1,0,False
+Cornell College,tennis,Men,read again,12,1,0,2,0,False,11,1,0,2,0,False
+Cornell College,tennis,Women,read again,11,1,0,2,0,False,11,1,0,2,0,False
+Creighton,golf,Women,read again,10,0,0,2,0,False,10,0,0,2,0,False
+Creighton,tennis,Men,read again,4,2,1,1,1,True,7,4,1,1,3,True
+Creighton,track_indoor,Men,read again,25,0,0,5,0,False,28,1,0,5,0,False
+Creighton,track_outdoor,Men,read again,25,0,0,5,0,False,28,1,0,5,0,False
+Dallas Baptist,golf,Women,read again,7,0,0,1,0,False,7,0,0,1,0,False
+Dartmouth,golf,Women,read again,9,1,0,1,0,False,9,1,0,1,0,False
+Dartmouth,tennis,Women,read again,11,0,0,2,0,False,11,1,0,2,0,False
+Dayton,golf,Women,read again,8,0,0,1,0,False,9,0,0,1,0,False
+Dayton,tennis,Men,read again,9,2,0,1,1,True,10,3,0,2,1,True
+DePaul,tennis,Men,read again,6,5,0,1,4,True,10,9,0,2,7,True
+Delaware,golf,Men,read again,7,4,0,1,3,True,9,5,0,1,4,True
+Delaware,golf,Women,read again,8,1,0,1,0,False,7,1,0,1,0,False
+Delaware,tennis,Men,read again,10,6,0,2,4,True,9,7,0,1,6,True
+Delaware,tennis,Women,read again,10,8,0,2,6,True,10,5,0,2,3,True
+Denver,golf,Men,read again,9,2,0,1,1,True,9,2,0,1,1,True
+Denver,golf,Women,read again,9,4,0,1,3,True,7,3,0,1,2,True
+Denver,tennis,Men,read again,10,8,0,2,6,True,9,7,0,1,6,True
+Detroit Mercy,golf,Men,read again,9,0,0,1,0,False,10,1,0,2,0,False
+Detroit Mercy,golf,Women,read again,6,1,0,1,0,False,8,0,3,1,0,False
+Dickinson,golf,Men,read again,19,0,0,3,0,False,17,0,0,3,0,False
+Dominican CA,tennis,Women,read again,8,2,0,1,1,True,8,2,0,1,1,True
+Drury,tennis,Men,read again,16,12,0,3,9,True,16,12,0,3,9,True
+Drury,tennis,Women,read again,11,9,0,2,7,True,11,9,0,2,7,True
+East Carolina,golf,Men,read again,9,2,0,1,1,True,9,3,1,1,2,True
+East Carolina,golf,Women,read again,8,3,1,1,2,True,9,4,0,1,3,True
+East Texas Baptist,golf,Men,replaced from a file,10,0,0,2,0,False,10,0,0,2,0,False
+Eastern Connecticut State,golf,Men,read again,17,0,10,3,0,False,10,0,3,2,0,False
+Eastern Connecticut State,golf,Women,read again,10,0,3,2,0,False,8,0,1,1,0,False
+Eastern Ill.,golf,Women,read again,5,0,0,1,0,False,6,0,0,1,0,False
+Eastern Ky.,beach_volleyball,Women,read again,18,3,0,3,0,False,17,1,0,3,0,False
+Eastern Mich.,tennis,Women,read again,6,6,0,1,5,True,8,8,0,1,7,True
+Edgewood,track_indoor,Men,read again,4,0,0,1,0,False,4,0,0,1,0,False
+Edgewood,track_indoor,Women,read again,6,0,0,1,0,False,6,0,0,1,0,False
+Edgewood,track_outdoor,Men,read again,4,0,0,1,0,False,4,0,0,1,0,False
+Edgewood,track_outdoor,Women,read again,6,0,0,1,0,False,6,0,0,1,0,False
+Edward Waters,track_indoor,Men,read again,15,1,0,3,0,False,15,1,0,3,0,False
+Edward Waters,track_outdoor,Men,read again,15,1,0,3,0,False,15,1,0,3,0,False
+Elizabeth City State,golf,Men,read again,8,0,2,1,0,False,8,0,2,1,0,False
+Elizabeth City State,tennis,Women,read again,6,2,0,1,1,True,6,2,0,1,1,True
+Elon,golf,Men,read again,9,2,0,1,1,True,9,2,0,1,1,True
+Elon,golf,Women,read again,7,5,0,1,4,True,8,7,0,1,6,True
+Elon,tennis,Women,read again,9,5,0,1,4,True,8,3,0,1,2,True
+FGCU,golf,Men,read again,5,2,0,1,1,True,8,3,0,1,2,True
+FGCU,golf,Women,read again,7,0,0,1,0,False,8,3,0,1,2,True
+FGCU,tennis,Women,read again,8,6,0,1,5,True,8,6,0,1,5,True
+FIU,tennis,Women,read again,7,6,0,1,5,True,7,6,0,1,5,True
+Fla. Atlantic,tennis,Men,replaced from a file,10,8,0,2,6,True,10,8,0,2,6,True
+Fla. Atlantic,tennis,Women,read again,8,8,0,1,7,True,8,7,0,1,6,True
+Florida,basketball,Women,read again,14,3,0,2,1,True,12,7,0,2,5,True
+Florida St.,golf,Men,read again,7,4,0,1,3,True,9,4,0,1,3,True
+Florida St.,golf,Women,read again,9,4,1,1,3,True,8,4,0,1,3,True
+Florida St.,lacrosse,Women,read again,38,0,0,7,0,False,38,1,0,7,0,False
+Florida St.,tennis,Men,read again,5,3,0,1,2,True,10,7,0,2,5,True
+Florida St.,tennis,Women,read again,6,4,0,1,3,True,10,7,0,2,5,True
+Fort Hays State,tennis,Women,read again,14,6,0,2,4,True,8,5,0,1,4,True
+Fort Lewis,golf,Men,read again,7,0,0,1,0,False,9,0,0,1,0,False
+Fort Lewis,golf,Women,read again,8,0,0,1,0,False,7,0,0,1,0,False
+Fresno St.,golf,Men,read again,6,0,1,1,0,False,7,0,1,1,0,False
+Fresno St.,golf,Women,read again,9,2,0,1,1,True,6,3,0,1,2,True
+Fresno St.,tennis,Women,read again,6,4,0,1,3,True,8,7,0,1,6,True
+Furman,tennis,Women,read again,7,3,0,1,2,True,7,3,0,1,2,True
+Ga. Southern,golf,Men,read again,9,3,0,1,2,True,9,3,0,1,2,True
+Ga. Southern,golf,Women,read again,8,3,0,1,2,True,5,3,0,1,2,True
+Ga. Southern,tennis,Men,read again,8,6,0,1,5,True,7,5,0,1,4,True
+Ga. Southern,tennis,Women,read again,9,7,0,1,6,True,7,6,0,1,5,True
+George Mason,golf,Men,read again,7,2,0,1,1,True,9,3,0,1,2,True
+George Mason,tennis,Women,read again,12,3,0,2,1,True,10,4,0,2,2,True
+George Washington,tennis,Women,read again,9,5,0,1,4,True,9,5,0,1,4,True
+Georgia,tennis,Men,replaced from a file,3,1,0,1,0,False,3,1,0,1,0,False
+Georgia Tech,baseball,Men,read again,36,1,0,7,0,False,36,1,0,7,0,False
+Georgia Tech,cross_country,Men,read again,13,0,0,2,0,False,13,0,0,2,0,False
+Georgia Tech,cross_country,Women,read again,17,1,0,3,0,False,17,1,0,3,0,False
+Georgia Tech,softball,Women,no 2025-26 page found,24,0,0,4,0,False,24,0,0,4,0,False
+Georgia Tech,swimming,Women,read again,23,6,0,4,2,True,23,6,0,4,2,True
+Georgia Tech,tennis,Men,read again,8,4,0,1,3,True,8,4,0,1,3,True
+Georgia Tech,tennis,Women,read again,7,5,0,1,4,True,7,5,0,1,4,True
+Georgia Tech,track_indoor,Men,read again,23,0,1,4,0,False,23,0,1,4,0,False
+Georgia Tech,track_indoor,Women,read again,30,1,0,6,0,False,30,1,0,6,0,False
+Georgia Tech,track_outdoor,Men,read again,23,0,1,4,0,False,23,0,1,4,0,False
+Georgia Tech,track_outdoor,Women,read again,30,1,0,6,0,False,30,1,0,6,0,False
+Gordon,golf,Women,read again,6,0,0,1,0,False,6,0,0,1,0,False
+Grand Canyon,tennis,Men,read again,8,8,0,1,7,True,8,8,0,1,7,True
+Grand Canyon,tennis,Women,read again,8,6,0,1,5,True,8,6,0,1,5,True
+Green Bay,basketball,Women,read again,13,0,0,2,0,False,14,0,0,2,0,False
+Greensboro,golf,Men,read again,12,1,2,2,0,False,14,2,0,2,0,False
+Grinnell,golf,Women,read again,8,0,0,1,0,False,8,4,0,1,3,True
+Grinnell,tennis,Women,read again,15,6,0,3,3,True,18,7,0,3,4,True
+Guilford,tennis,Men,read again,3,0,0,1,0,False,8,1,0,1,0,False
+Hawaii Hilo,tennis,Men,read again,10,8,0,2,6,True,10,8,0,2,6,True
+Hawaii Hilo,tennis,Women,read again,8,5,0,1,4,True,7,4,0,1,3,True
+Hawaii Pacific,stunt,Women,read again,27,0,27,5,,,21,0,19,4,0,False
+High Point,golf,Women,read again,9,4,0,1,3,True,9,3,0,1,2,True
+Houston,golf,Men,read again,12,7,0,2,5,True,14,7,0,2,5,True
+Houston,golf,Women,read again,7,7,0,1,6,True,8,7,0,1,6,True
+Houston,tennis,Women,read again,4,4,0,1,3,True,8,8,0,1,7,True
+Houston Christian,golf,Men,read again,4,1,0,1,0,False,11,1,0,2,0,False
+Howard,tennis,Men,athletes listed twice,16,6,0,3,3,True,8,3,0,1,2,True
+Howard,tennis,Women,athletes listed twice,17,0,0,3,0,False,9,0,0,1,0,False
+Husson,golf,Women,read again,3,0,3,1,,,5,0,0,1,0,False
+Husson,tennis,Women,read again,7,0,0,1,0,False,9,0,0,1,0,False
+Illinois,golf,Men,read again,9,4,0,1,3,True,9,4,0,1,3,True
+Illinois St.,tennis,Women,read again,7,6,0,1,5,True,7,7,0,1,6,True
+Illinois Tech,tennis,Women,read again,9,2,1,1,1,True,9,2,0,1,1,True
+Immaculata,tennis,Men,read again,6,0,0,1,0,False,8,0,0,1,0,False
+Immaculata,tennis,Women,read again,6,0,1,1,0,False,8,0,1,1,0,False
+Indiana,tennis,Men,read again,10,0,1,2,0,False,13,3,0,2,1,True
+Indiana St.,basketball,Women,read again,14,0,0,2,0,False,14,0,0,2,0,False
+Iowa,baseball,Men,read again,37,0,0,7,0,False,37,0,0,7,0,False
+Iowa,golf,Men,read again,5,0,0,1,0,False,7,0,0,1,0,False
+Iowa,golf,Women,read again,5,2,0,1,1,True,9,2,0,1,1,True
+Iowa,softball,Women,read again,24,0,0,4,0,False,25,1,0,5,0,False
+Iowa,tennis,Women,read again,7,4,0,1,3,True,8,7,0,1,6,True
+Jacksonville St.,tennis,Men,read again,8,6,0,1,5,True,10,8,0,2,6,True
+Jacksonville St.,tennis,Women,read again,7,7,0,1,6,True,8,7,0,1,6,True
+James Madison,golf,Women,read again,8,1,0,1,0,False,7,1,0,1,0,False
+James Madison,tennis,Men,read again,10,5,0,2,3,True,9,4,0,1,3,True
+James Madison,tennis,Women,read again,8,4,0,1,3,True,8,5,0,1,4,True
+Jamestown,golf,Men,read again,17,3,0,3,0,False,17,2,0,3,0,False
+Jamestown,golf,Women,read again,8,0,0,1,0,False,10,1,0,2,0,False
+John Carroll,golf,Men,read again,16,0,4,3,0,False,14,0,0,2,0,False
+Johnson C Smith,tennis,Women,read again,5,0,3,1,0,False,5,0,3,1,0,False
+Kansas St.,basketball,Men,read again,14,3,0,2,1,True,14,5,0,2,3,True
+Kentucky,baseball,Men,read again,40,2,0,8,0,False,40,2,0,8,0,False
+Kentucky,gymnastics,Women,read again,19,0,0,3,0,False,19,0,0,3,0,False
+Kentucky,softball,Women,read again,19,0,0,3,0,False,20,0,0,4,0,False
+Kentucky,stunt,Women,read again,66,0,0,13,0,False,66,0,0,13,0,False
+Kentucky,track_indoor,Men,read again,35,10,1,7,3,True,35,11,0,7,4,True
+Kentucky,track_indoor,Women,read again,42,7,0,8,0,False,42,7,0,8,0,False
+Kentucky,track_outdoor,Men,read again,35,10,1,7,3,True,35,11,0,7,4,True
+Kentucky,track_outdoor,Women,read again,42,7,0,8,0,False,42,7,0,8,0,False
+Kentucky Wesleyan,golf,Women,read again,4,0,0,1,0,False,7,0,0,1,0,False
+LIU,acro_tumbling,Women,read again,29,2,1,5,0,False,29,2,0,5,0,False
+LIU,bowling,Women,read again,7,0,0,1,0,False,7,0,0,1,0,False
+LIU,equestrian,Women,read again,43,0,0,8,0,False,43,0,0,8,0,False
+LIU,gymnastics,Women,read again,20,5,0,4,1,True,20,5,0,4,1,True
+LIU,rowing,Women,read again,16,0,0,3,0,False,16,0,0,3,0,False
+LIU,wrestling,Men,read again,24,1,0,4,0,False,24,1,0,4,0,False
+LSU,baseball,Men,read again,38,0,0,7,0,False,38,0,0,7,0,False
+LSU,beach_volleyball,Women,read again,19,1,0,3,0,False,19,1,0,3,0,False
+LSU,gymnastics,Women,read again,21,0,0,4,0,False,21,0,0,4,0,False
+LSU,softball,Women,read again,23,0,0,4,0,False,23,0,0,4,0,False
+LSU,swimming,Men,read again,21,12,0,4,8,True,21,12,0,4,8,True
+LSU,swimming,Women,read again,20,15,0,4,11,True,20,15,0,4,11,True
+La Verne,golf,Men,read again,3,0,0,1,0,False,6,1,0,1,0,False
+La Verne,golf,Women,read again,3,0,0,1,0,False,6,0,0,1,0,False
+Lake Forest,golf,Women,read again,6,0,0,1,0,False,11,1,0,2,0,False
+Lake Forest,tennis,Women,read again,7,2,0,1,1,True,8,2,0,1,1,True
+Lamar University,golf,Men,read again,7,7,0,1,6,True,8,8,0,1,7,True
+Lamar University,golf,Women,read again,6,4,0,1,3,True,8,6,0,1,5,True
+Lamar University,tennis,Women,read again,9,8,0,1,7,True,9,8,0,1,7,True
+LeMoyne-Owen,tennis,Men,no 2025-26 page found,5,3,0,1,2,True,5,3,0,1,2,True
+Lee,golf,Women,read again,7,4,0,1,3,True,8,3,0,1,2,True
+Lee,tennis,Men,read again,7,6,0,1,5,True,7,7,0,1,6,True
+Lee,tennis,Women,read again,8,6,0,1,5,True,7,6,0,1,5,True
+Lehman,tennis,Men,read again,11,0,0,2,0,False,11,0,0,2,0,False
+Lindenwood,golf,Women,read again,9,4,0,1,3,True,9,3,0,1,2,True
+Linfield,track_indoor,Men,read again,37,1,0,7,0,False,37,1,0,7,0,False
+Linfield,track_indoor,Women,read again,41,0,0,8,0,False,41,0,0,8,0,False
+Linfield,track_outdoor,Men,read again,37,1,0,7,0,False,37,1,0,7,0,False
+Linfield,track_outdoor,Women,read again,41,0,0,8,0,False,41,0,0,8,0,False
+Lipscomb,golf,Men,read again,8,4,0,1,3,True,8,5,0,1,4,True
+Livingstone,tennis,Women,read again,6,2,3,1,1,True,6,2,3,1,1,True
+Lock Haven,golf,Women,read again,5,0,0,1,0,False,8,0,0,1,0,False
+Lock Haven,tennis,Women,read again,6,0,0,1,0,False,7,0,0,1,0,False
+Longwood,golf,Men,read again,5,3,0,1,2,True,9,5,0,1,4,True
+Louisiana,track_indoor,Men,read again,42,6,0,8,0,False,42,6,0,8,0,False
+Louisiana,track_indoor,Women,read again,50,11,0,10,1,True,50,11,0,10,1,True
+Louisiana,track_outdoor,Men,read again,42,6,0,8,0,False,42,6,0,8,0,False
+Louisiana,track_outdoor,Women,read again,50,11,0,10,1,True,50,11,0,10,1,True
+Louisiana Tech,tennis,Women,read again,8,7,0,1,6,True,8,7,0,1,6,True
+Marquette,track_indoor,Men,2026-27 athletes taken out,54,1,0,10,0,False,44,0,0,8,0,False
+Marquette,track_indoor,Women,2026-27 athletes taken out,49,0,0,9,0,False,42,0,0,8,0,False
+Marquette,track_outdoor,Men,2026-27 athletes taken out,54,1,0,10,0,False,44,0,0,8,0,False
+Marquette,track_outdoor,Women,2026-27 athletes taken out,49,0,0,9,0,False,42,0,0,8,0,False
+Marshall,golf,Men,read again,7,0,1,1,0,False,9,0,1,1,0,False
+Marshall,golf,Women,read again,4,0,0,1,0,False,6,1,0,1,0,False
+Marshall,tennis,Women,read again,5,4,0,1,3,True,9,6,0,1,5,True
+Martin Luther,tennis,Women,read again,9,0,0,1,0,False,9,0,0,1,0,False
+Mary,golf,Men,replaced from a file,14,1,0,2,0,False,14,1,0,2,0,False
+Mary,golf,Women,read again,6,0,0,1,0,False,7,0,0,1,0,False
+Mary Washington,tennis,Women,read again,14,1,0,2,0,False,13,1,0,2,0,False
+Maryville College,golf,Men,read again,9,0,9,1,,,5,1,0,1,0,False
+Maryville College,golf,Women,read again,5,0,2,1,0,False,6,0,0,1,0,False
+Maryville College,tennis,Women,read again,6,0,0,1,0,False,6,0,0,1,0,False
+McMurry,swimming,Men,read again,16,2,0,3,0,False,16,2,0,3,0,False
+McMurry,swimming,Women,read again,6,1,0,1,0,False,6,1,0,1,0,False
+Memphis,basketball,Women,read again,12,1,0,2,0,False,11,0,0,2,0,False
+Memphis,golf,Men,read again,9,7,0,1,6,True,8,7,0,1,6,True
+Memphis,golf,Women,read again,7,3,0,1,2,True,8,4,0,1,3,True
+Memphis,tennis,Men,read again,10,10,0,2,8,True,11,11,0,2,9,True
+Memphis,tennis,Women,read again,6,6,0,1,5,True,8,8,0,1,7,True
+Miami (FL),rowing,Women,read again,58,23,0,11,12,True,58,23,0,11,12,True
+Miami (FL),soccer,Women,read again,31,6,0,6,0,False,27,6,0,5,1,True
+Miami (OH),golf,Men,read again,9,0,0,1,0,False,11,2,0,2,0,False
+Michigan St.,golf,Men,read again,10,2,0,2,0,False,10,2,0,2,0,False
+Michigan St.,golf,Women,read again,9,8,0,1,7,True,9,8,0,1,7,True
+Michigan St.,tennis,Men,read again,3,2,0,1,1,True,8,4,0,1,3,True
+Midwestern State,tennis,Men,read again,10,8,0,2,6,True,10,8,0,2,6,True
+Midwestern State,tennis,Women,read again,9,7,0,1,6,True,9,7,0,1,6,True
+Miles,cross_country,Women,"older team, taken out",11,0,0,2,0,False,,,,,,
+Millersville,basketball,Men,replaced from a file,14,0,0,2,0,False,16,1,0,3,0,False
+Millersville,golf,Men,read again,5,1,0,1,0,False,10,1,1,2,0,False
+Millersville,golf,Women,read again,8,0,1,1,0,False,8,0,0,1,0,False
+Millersville,tennis,Women,read again,11,3,1,2,1,True,11,3,0,2,1,True
+Minnesota Crookston,golf,Men,read again,11,4,0,2,2,True,11,4,0,2,2,True
+Minnesota Crookston,golf,Women,read again,6,1,0,1,0,False,7,0,0,1,0,False
+Minnesota Crookston,tennis,Women,read again,9,6,0,1,5,True,9,6,0,1,5,True
+Minnesota Crookston,track_indoor,Women,no 2025-26 page found,16,1,0,3,0,False,16,1,0,3,0,False
+Minnesota Crookston,track_outdoor,Women,no 2025-26 page found,16,1,0,3,0,False,16,1,0,3,0,False
+Minnesota Duluth,basketball,Men,read again,15,0,0,3,0,False,16,0,0,3,0,False
+Minnesota Morris,tennis,Women,read again,9,2,0,1,1,True,9,2,0,1,1,True
+Minnesota State Moorhead,golf,Women,read again,6,0,0,1,0,False,6,0,0,1,0,False
+Minnesota State Moorhead,tennis,Women,read again,9,2,0,1,1,True,9,2,0,1,1,True
+Misericordia,golf,Women,read again,7,0,0,1,0,False,7,0,0,1,0,False
+Mississippi College,tennis,Men,read again,11,7,4,2,5,True,12,10,0,2,8,True
+Mississippi College,tennis,Women,read again,9,4,3,1,3,True,9,5,0,1,4,True
+Mississippi University for Women,golf,Men,read again,4,1,0,1,0,False,8,1,1,1,0,False
+Mississippi University for Women,golf,Women,read again,5,0,0,1,0,False,6,0,0,1,0,False
+Mississippi University for Women,tennis,Men,read again,6,4,0,1,3,True,9,7,0,1,6,True
+Mississippi University for Women,tennis,Women,read again,3,0,0,1,0,False,7,0,0,1,0,False
+Mississippi Val.,tennis,Men,read again,6,2,1,1,1,True,6,3,0,1,2,True
+Mississippi Val.,tennis,Women,read again,6,4,0,1,3,True,6,4,0,1,3,True
+Missouri,golf,Women,read again,6,4,0,1,3,True,9,4,0,1,3,True
+Missouri,tennis,Women,read again,7,4,0,1,3,True,7,5,0,1,4,True
+Monmouth College,tennis,Men,read again,9,0,2,1,0,False,10,0,0,2,0,False
+Monmouth College,tennis,Women,read again,9,0,2,1,0,False,8,0,0,1,0,False
+Montana,golf,Women,read again,7,0,0,1,0,False,8,0,0,1,0,False
+Montana St.,tennis,Women,read again,7,6,0,1,5,True,7,6,0,1,5,True
+Montana State Billings,golf,Men,read again,9,3,0,1,2,True,11,3,0,2,1,True
+Montana State Billings,golf,Women,read again,9,6,0,1,5,True,10,5,0,2,3,True
+Morehead St.,golf,Men,read again,12,0,0,2,0,False,10,0,0,2,0,False
+Morehead St.,golf,Women,read again,7,2,0,1,1,True,8,2,0,1,1,True
+Murray St.,basketball,Women,read again,12,1,0,2,0,False,13,1,0,2,0,False
+N.C. A&T,tennis,Women,read again,7,6,0,1,5,True,7,6,0,1,5,True
+Nebraska,baseball,Men,read again,41,1,0,8,0,False,41,1,0,8,0,False
+Nebraska,beach_volleyball,Women,read again,16,1,0,3,0,False,16,1,0,3,0,False
+Nebraska,golf,Men,read again,8,0,0,1,0,False,10,2,0,2,0,False
+Nebraska,softball,Women,read again,23,0,0,4,0,False,23,0,0,4,0,False
+Nebraska Kearney,golf,Women,read again,9,2,0,1,1,True,10,2,0,2,0,False
+Nebraska Kearney,tennis,Men,read again,7,7,0,1,6,True,8,8,0,1,7,True
+Nebraska Kearney,tennis,Women,read again,9,7,0,1,6,True,8,7,0,1,6,True
+Neumann,tennis,Men,read again,7,1,0,1,0,False,7,1,0,1,0,False
+New England,swimming,Women,read again,23,0,0,4,0,False,23,0,0,4,0,False
+New England College,skiing,Men,read again,5,1,0,1,0,False,5,1,0,1,0,False
+New Mexico,baseball,Men,read again,36,3,0,7,0,False,36,3,0,7,0,False
+New Mexico,softball,Women,read again,22,0,22,4,,,25,0,0,5,0,False
+New Mexico St.,golf,Women,read again,6,1,1,1,0,False,9,3,0,1,2,True
+New Orleans,tennis,Men,read again,4,4,0,1,3,True,8,8,0,1,7,True
+Norfolk St.,tennis,Men,read again,7,7,0,1,6,True,10,9,0,2,7,True
+North Texas,golf,Men,read again,9,6,0,1,5,True,9,5,0,1,4,True
+Northeastern State,golf,Men,read again,9,3,0,1,2,True,10,3,0,2,1,True
+Northeastern State,golf,Women,read again,5,3,0,1,2,True,5,3,0,1,2,True
+Northeastern State,tennis,Men,read again,9,9,0,1,8,True,9,9,0,1,8,True
+Northeastern State,tennis,Women,read again,7,7,0,1,6,True,8,8,0,1,7,True
+Northern Ariz.,golf,Women,read again,7,6,0,1,5,True,8,8,0,1,7,True
+Northwest Nazarene,golf,Men,read again,16,0,3,3,0,False,16,0,0,3,0,False
+Northwest Nazarene,golf,Women,read again,12,0,2,2,0,False,7,0,0,1,0,False
+Northwestern,baseball,Men,read again,36,0,0,7,0,False,36,0,0,7,0,False
+Northwestern,lacrosse,Women,read again,39,1,0,7,0,False,39,1,0,7,0,False
+Northwestern,soccer,Men,read again,29,5,0,5,0,False,29,5,0,5,0,False
+Notre Dame,ice_hockey,Men,read again,27,9,0,5,4,True,27,9,0,5,4,True
+Notre Dame,rowing,Women,read again,66,1,0,13,0,False,66,1,0,13,0,False
+Notre Dame,tennis,Men,read again,11,4,0,2,2,True,11,4,0,2,2,True
+Notre Dame,tennis,Women,read again,9,1,0,1,0,False,9,1,0,1,0,False
+Oberlin,tennis,Men,read again,12,2,0,2,0,False,15,2,0,3,0,False
+Oberlin,tennis,Women,read again,12,1,1,2,0,False,10,0,0,2,0,False
+Oklahoma,golf,Men,read again,9,0,0,1,0,False,12,0,0,2,0,False
+Oklahoma Baptist,golf,Women,read again,12,2,0,2,0,False,8,1,0,1,0,False
+Oklahoma St.,golf,Women,read again,7,4,0,1,3,True,9,3,0,1,2,True
+Old Dominion,baseball,Men,read again,42,0,0,8,0,False,42,0,0,8,0,False
+Old Dominion,golf,Men,read again,7,4,0,1,3,True,9,5,0,1,4,True
+Old Dominion,golf,Women,read again,3,3,0,1,2,True,7,6,0,1,5,True
+Old Dominion,tennis,Women,read again,4,3,0,1,2,True,7,6,0,1,5,True
+Ole Miss,tennis,Women,read again,6,4,0,1,3,True,8,5,0,1,4,True
+Oral Roberts,golf,Men,read again,9,7,0,1,6,True,7,5,0,1,4,True
+Oral Roberts,golf,Women,read again,6,4,0,1,3,True,5,1,0,1,0,False
+Pacific,golf,Men,athletes listed twice,16,4,0,3,1,True,8,2,0,1,1,True
+Pacific,tennis,Men,read again,9,7,1,1,6,True,10,6,1,2,4,True
+Pacific,tennis,Women,read again,12,2,0,2,0,False,11,3,0,2,1,True
+Penn St.,baseball,Men,read again,39,0,0,7,0,False,39,0,0,7,0,False
+Penn St.,basketball,Men,read again,12,5,0,2,3,True,13,4,0,2,2,True
+Penn St.,field_hockey,Women,read again,26,3,0,5,0,False,26,3,0,5,0,False
+Penn St.,football,Men,read again,120,1,0,24,0,False,120,1,0,24,0,False
+Penn St.,gymnastics,Men,read again,16,5,1,3,2,True,16,5,1,3,2,True
+Penn St.,gymnastics,Women,read again,17,0,0,3,0,False,17,0,0,3,0,False
+Penn St.,soccer,Women,read again,27,2,0,5,0,False,27,2,0,5,0,False
+Penn St.,softball,Women,read again,20,0,0,4,0,False,20,0,0,4,0,False
+Penn St.,track_indoor,Men,read again,52,3,0,10,0,False,52,3,0,10,0,False
+Penn St.,track_indoor,Women,read again,53,8,0,10,0,False,54,9,0,10,0,False
+Penn St.,track_outdoor,Men,read again,52,3,0,10,0,False,52,3,0,10,0,False
+Penn St.,track_outdoor,Women,read again,53,8,0,10,0,False,54,9,0,10,0,False
+Penn St.,volleyball,Men,read again,20,2,1,4,0,False,20,2,1,4,0,False
+Penn St.,wrestling,Men,read again,31,1,0,6,0,False,31,1,0,6,0,False
+Penn State Abington,track_outdoor,Women,read again,13,0,5,2,0,False,13,0,5,2,0,False
+Pepperdine,golf,Men,read again,9,3,0,1,2,True,9,2,0,1,1,True
+Pepperdine,golf,Women,read again,7,4,0,1,3,True,7,5,0,1,4,True
+Pepperdine,tennis,Men,read again,7,7,0,1,6,True,9,9,0,1,8,True
+Pepperdine,tennis,Women,read again,7,6,0,1,5,True,8,7,0,1,6,True
+Piedmont,golf,Women,read again,8,0,0,1,0,False,8,0,0,1,0,False
+Piedmont,tennis,Men,read again,10,3,0,2,1,True,10,3,0,2,1,True
+Pittsburgh,basketball,Women,read again,12,1,0,2,0,False,14,7,0,2,5,True
+Portland St.,tennis,Men,read again,7,6,0,1,5,True,8,8,0,1,7,True
+Post,tennis,Women,read again,8,5,3,1,4,True,6,6,0,1,5,True
+Prairie View,golf,Women,read again,7,0,4,1,0,False,9,0,4,1,0,False
+Pratt,golf,Men,read again,9,2,0,1,1,True,9,2,0,1,1,True
+Presbyterian,golf,Men,read again,8,0,0,1,0,False,8,0,0,1,0,False
+Presbyterian,golf,Women,read again,4,0,0,1,0,False,6,0,0,1,0,False
+Presbyterian,tennis,Men,read again,6,5,0,1,4,True,8,6,0,1,5,True
+Princeton,tennis,Women,read again,11,2,0,2,0,False,11,2,0,2,0,False
+Providence,basketball,Men,read again,12,1,0,2,0,False,15,3,0,3,0,False
+Purdue,baseball,Men,read again,37,3,0,7,0,False,37,3,0,7,0,False
+Purdue,tennis,Women,read again,9,0,9,1,,,8,4,0,1,3,True
+Purdue Fort Wayne,golf,Men,read again,8,0,0,1,0,False,9,0,0,1,0,False
+Purdue Fort Wayne,golf,Women,read again,6,2,0,1,1,True,8,3,0,1,2,True
+Purdue Fort Wayne,soccer,Women,read again,29,0,0,5,0,False,28,1,0,5,0,False
+Quinnipiac,basketball,Women,read again,13,2,0,2,0,False,12,2,0,2,0,False
+Quinnipiac,golf,Women,read again,10,2,0,2,0,False,11,1,0,2,0,False
+Quinnipiac,tennis,Men,read again,6,5,0,1,4,True,9,8,0,1,7,True
+Quinnipiac,tennis,Women,read again,7,1,0,1,0,False,10,2,0,2,0,False
+Rhode Island,tennis,Women,read again,9,6,0,1,5,True,9,3,0,1,2,True
+Rhodes,golf,Women,read again,7,0,0,1,0,False,5,1,0,1,0,False
+Rhodes,tennis,Women,read again,11,1,0,2,0,False,8,1,0,1,0,False
+Rice,golf,Men,read again,8,2,0,1,1,True,9,2,0,1,1,True
+Rice,golf,Women,read again,7,3,0,1,2,True,3,2,0,1,1,True
+Rutgers,golf,Men,read again,8,3,0,1,2,True,9,1,0,1,0,False
+SIUE,tennis,Women,read again,10,4,0,2,2,True,10,4,0,2,2,True
+SUNY Purchase,tennis,Men,read again,11,0,2,2,0,False,11,0,2,2,0,False
+Saint Johns MN,tennis,Men,read again,11,0,0,2,0,False,11,0,0,2,0,False
+Saint Joseph's,golf,Men,read again,10,0,0,2,0,False,9,0,0,1,0,False
+Saint Joseph's,golf,Women,read again,10,1,0,2,0,False,9,1,0,1,0,False
+Saint Martins,golf,Men,read again,9,1,0,1,0,False,9,1,0,1,0,False
+Saint Marys Minnesota,tennis,Men,read again,9,0,1,1,0,False,9,0,0,1,0,False
+Saint Marys Minnesota,tennis,Women,read again,10,0,0,2,0,False,10,0,0,2,0,False
+Samford,golf,Women,read again,5,0,0,1,0,False,9,0,0,1,0,False
+San Diego,golf,Men,read again,9,2,0,1,1,True,10,2,0,2,0,False
+San Diego St.,baseball,Men,read again,40,0,0,8,0,False,40,0,0,8,0,False
+San Diego St.,golf,Women,read again,9,7,0,1,6,True,7,5,0,1,4,True
+San Diego St.,lacrosse,Women,read again,29,1,0,5,0,False,29,1,0,5,0,False
+San Diego St.,softball,Women,read again,22,0,0,4,0,False,22,0,0,4,0,False
+San Jose St.,baseball,Men,read again,40,0,0,8,0,False,40,0,0,8,0,False
+San Jose St.,beach_volleyball,Women,read again,17,1,1,3,0,False,17,1,0,3,0,False
+San Jose St.,gymnastics,Women,read again,18,3,0,3,0,False,18,3,0,3,0,False
+San Jose St.,soccer,Men,read again,31,3,0,6,0,False,31,3,0,6,0,False
+San Jose St.,soccer,Women,read again,30,3,0,6,0,False,30,3,0,6,0,False
+San Jose St.,softball,Women,read again,21,1,0,4,0,False,21,1,0,4,0,False
+San Jose St.,water_polo,Women,read again,23,7,0,4,3,True,23,7,0,4,3,True
+Savannah State,tennis,Women,read again,7,2,0,1,1,True,7,2,0,1,1,True
+Seattle U,baseball,Men,read again,33,0,33,6,,,33,0,1,6,0,False
+Seattle U,golf,Men,read again,7,0,7,1,,,8,2,0,1,1,True
+Seattle U,golf,Women,read again,8,0,8,1,,,8,5,0,1,4,True
+Seattle U,softball,Women,read again,21,0,21,4,,,21,0,0,4,0,False
+Seattle U,tennis,Women,read again,8,0,8,1,,,8,3,0,1,2,True
+Seattle U,track_outdoor,Men,read again,25,0,4,5,0,False,23,0,2,4,0,False
+Seattle U,track_outdoor,Women,read again,20,1,4,4,0,False,20,1,4,4,0,False
+Seton Hall,golf,Men,read again,7,2,0,1,1,True,9,2,0,1,1,True
+Seton Hall,golf,Women,read again,6,4,0,1,3,True,6,6,0,1,5,True
+Shenandoah,golf,Men,read again,13,0,2,2,0,False,18,0,0,3,0,False
+Shenandoah,golf,Women,read again,7,0,1,1,0,False,7,0,0,1,0,False
+Shorter,tennis,Women,read again,6,4,0,1,3,True,6,4,0,1,3,True
+Siena,golf,Men,read again,8,1,0,1,0,False,8,0,0,1,0,False
+Sioux Falls,golf,Men,read again,19,0,0,3,0,False,15,0,0,3,0,False
+Sioux Falls,golf,Women,read again,11,0,0,2,0,False,9,0,0,1,0,False
+Sioux Falls,tennis,Women,read again,14,1,0,2,0,False,14,0,0,2,0,False
+South Alabama,golf,Women,read again,8,4,0,1,3,True,7,4,0,1,3,True
+South Alabama,tennis,Men,read again,7,6,0,1,5,True,7,6,0,1,5,True
+South Carolina,beach_volleyball,Women,read again,19,0,0,3,0,False,19,0,0,3,0,False
+South Carolina,softball,Women,read again,23,0,0,4,0,False,23,0,0,4,0,False
+South Carolina,track_indoor,Men,read again,30,4,0,6,0,False,30,4,0,6,0,False
+South Carolina,track_outdoor,Men,read again,30,4,0,6,0,False,30,4,0,6,0,False
+South Carolina St.,tennis,Men,read again,13,12,0,2,10,True,13,12,0,2,10,True
+South Carolina St.,tennis,Women,read again,7,5,0,1,4,True,7,5,0,1,4,True
+South Dakota,golf,Men,read again,10,0,1,2,0,False,10,1,0,2,0,False
+South Dakota,tennis,Women,read again,8,7,0,1,6,True,7,6,0,1,5,True
+South Fla.,golf,Men,read again,6,3,0,1,2,True,8,3,0,1,2,True
+Southeast Mo. St.,tennis,Women,read again,8,6,2,1,5,True,8,8,0,1,7,True
+Southern California,golf,Men,read again,7,5,0,1,4,True,7,6,0,1,5,True
+Southern California,track_indoor,Men,read again,31,7,0,6,1,True,31,7,0,6,1,True
+Southern California,track_outdoor,Men,read again,31,7,0,6,1,True,31,7,0,6,1,True
+Southern Ind.,tennis,Women,read again,7,4,0,1,3,True,7,4,0,1,3,True
+Southern Utah,golf,Women,read again,9,4,0,1,3,True,7,1,0,1,0,False
+Spring Hill,tennis,Men,read again,15,9,0,3,6,True,15,9,0,3,6,True
+Spring Hill,tennis,Women,read again,12,2,1,2,0,False,11,2,1,2,0,False
+St Catherine,golf,Women,read again,6,0,0,1,0,False,7,0,0,1,0,False
+St Catherine,tennis,Women,read again,7,0,0,1,0,False,7,0,0,1,0,False
+St Lawrence,skiing,Men,read again,12,4,1,2,2,True,12,4,1,2,2,True
+St Marys TX,tennis,Men,read again,13,7,0,2,5,True,15,8,0,3,5,True
+St Marys TX,tennis,Women,read again,9,5,0,1,4,True,8,3,0,1,2,True
+St Norbert,tennis,Men,read again,10,0,0,2,0,False,10,0,0,2,0,False
+St Thomas Texas,track_indoor,Women,read again,12,0,0,2,0,False,12,0,0,2,0,False
+St Thomas Texas,track_outdoor,Women,read again,12,0,0,2,0,False,12,0,0,2,0,False
+St. Thomas (MN),golf,Men,read again,8,0,0,1,0,False,7,0,0,1,0,False
+St. Thomas (MN),golf,Women,read again,9,1,0,1,0,False,7,1,0,1,0,False
+Stanford,baseball,Men,read again,39,3,0,7,0,False,39,3,0,7,0,False
+Stanford,beach_volleyball,Women,read again,21,4,0,4,0,False,21,4,0,4,0,False
+Stanford,gymnastics,Men,read again,19,1,0,3,0,False,19,1,0,3,0,False
+Stanford,gymnastics,Women,read again,19,3,0,3,0,False,19,3,0,3,0,False
+Stanford,lacrosse,Women,read again,34,0,0,6,0,False,34,0,0,6,0,False
+Stanford,softball,Women,read again,22,0,0,4,0,False,22,0,0,4,0,False
+Stanford,tennis,Men,read again,10,1,0,2,0,False,10,1,0,2,0,False
+Stanford,volleyball,Men,read again,19,1,0,3,0,False,19,1,0,3,0,False
+Stanford,water_polo,Women,read again,23,4,0,4,0,False,23,4,0,4,0,False
+Stetson,golf,Men,read again,7,7,0,1,6,True,8,7,0,1,6,True
+TCU,golf,Men,read again,9,0,1,1,0,False,10,1,0,2,0,False
+TCU,golf,Women,read again,8,4,0,1,3,True,7,4,0,1,3,True
+Tennessee,golf,Men,read again,8,2,0,1,1,True,8,2,0,1,1,True
+Texas,golf,Women,read again,11,8,0,2,6,True,9,5,0,1,4,True
+Texas A&M Kingsville,golf,Women,no 2025-26 page found,6,2,1,1,1,True,6,2,1,1,1,True
+Texas A&M Kingsville,stunt,Women,no 2025-26 page found,18,0,1,3,0,False,18,0,1,3,0,False
+Texas Tech,golf,Men,read again,10,6,0,2,4,True,9,5,0,1,4,True
+Texas Tech,golf,Women,read again,8,5,0,1,4,True,8,6,0,1,5,True
+The Citadel,tennis,Men,read again,15,0,0,3,0,False,15,0,0,3,0,False
+Thiel,track_indoor,Women,read again,9,0,1,1,0,False,9,0,0,1,0,False
+Thiel,track_outdoor,Women,read again,9,0,1,1,0,False,9,0,0,1,0,False
+Thomas College,tennis,Men,read again,11,0,0,2,0,False,11,0,0,2,0,False
+Thomas More,golf,Men,read again,10,0,1,2,0,False,10,0,0,2,0,False
+Thomas More,golf,Women,read again,7,0,1,1,0,False,10,0,0,2,0,False
+Thomas More,tennis,Women,read again,7,0,0,1,0,False,10,0,0,2,0,False
+Toledo,golf,Men,read again,9,4,0,1,3,True,9,6,0,1,5,True
+Toledo,golf,Women,read again,6,5,0,1,4,True,7,5,0,1,4,True
+Toledo,tennis,Men,read again,10,9,0,2,7,True,10,9,0,2,7,True
+Toledo,tennis,Women,read again,9,4,0,1,3,True,9,3,0,1,2,True
+Troy,tennis,Men,read again,9,9,0,1,8,True,9,9,0,1,8,True
+Tulane,tennis,Women,read again,8,3,0,1,2,True,8,3,0,1,2,True
+UC Davis,golf,Men,read again,6,2,0,1,1,True,8,2,0,1,1,True
+UC Davis,tennis,Women,read again,8,2,0,1,1,True,9,0,0,1,0,False
+UC San Diego,golf,Men,read again,4,1,0,1,0,False,9,1,0,1,0,False
+UCF,baseball,Men,read again,42,1,0,8,0,False,42,1,0,8,0,False
+UCF,softball,Women,read again,26,0,0,5,0,False,28,0,0,5,0,False
+UCF,tennis,Women,read again,10,10,0,2,8,True,10,9,0,2,7,True
+UIW,tennis,Men,read again,12,5,6,2,3,True,12,8,1,2,6,True
+UNC Asheville,tennis,Men,read again,8,6,0,1,5,True,8,6,0,1,5,True
+UNCW,tennis,Men,read again,12,7,0,2,5,True,9,4,0,1,3,True
+UNLV,golf,Men,read again,5,2,0,1,1,True,9,2,0,1,1,True
+UT Martin,golf,Men,read again,11,0,0,2,0,False,9,0,0,1,0,False
+UT Permian Basin,golf,Men,read again,8,5,0,1,4,True,9,6,0,1,5,True
+UT Permian Basin,golf,Women,read again,5,3,0,1,2,True,5,3,0,1,2,True
+UT Permian Basin,tennis,Men,replaced from a file,12,11,0,2,9,True,12,11,0,2,9,True
+UT Permian Basin,tennis,Women,read again,6,2,0,1,1,True,8,2,0,1,1,True
+UT Tyler,golf,Men,read again,9,0,0,1,0,False,10,0,0,2,0,False
+UT Tyler,golf,Women,read again,9,2,0,1,1,True,9,3,0,1,2,True
+UTSA,baseball,Men,read again,40,1,0,8,0,False,40,1,0,8,0,False
+UW-Superior,tennis,Women,read again,6,1,0,1,0,False,11,3,0,2,1,True
+Union TN,golf,Men,read again,14,0,4,2,0,False,11,0,0,2,0,False
+Union TN,golf,Women,read again,8,0,2,1,0,False,9,0,0,1,0,False
+University of Texas at Dallas,golf,Men,read again,8,2,0,1,1,True,9,1,0,1,0,False
+University of Texas at Dallas,golf,Women,read again,6,1,0,1,0,False,6,1,0,1,0,False
+University of Texas at Dallas,tennis,Men,read again,10,4,0,2,2,True,8,3,0,1,2,True
+Ursuline,golf,Men,no 2025-26 page found,9,2,0,1,1,True,9,2,0,1,1,True
+Ursuline,golf,Women,read again,4,1,0,1,0,False,4,1,0,1,0,False
+Ursuline,stunt,Women,read again,16,0,0,3,0,False,16,0,0,3,0,False
+Utah,basketball,Men,read again,14,5,0,2,3,True,15,7,0,3,4,True
+Utah St.,basketball,Women,read again,8,4,0,1,3,True,14,8,0,2,6,True
+Valdosta State,golf,Men,read again,12,4,0,2,2,True,11,5,0,2,3,True
+Valparaiso,golf,Men,read again,8,2,0,1,1,True,9,3,0,1,2,True
+Valparaiso,golf,Women,read again,8,1,0,1,0,False,7,1,0,1,0,False
+Valparaiso,tennis,Women,read again,7,1,0,1,0,False,8,1,0,1,0,False
+Vanderbilt,baseball,Men,read again,39,1,0,7,0,False,39,1,0,7,0,False
+Vanderbilt,lacrosse,Women,read again,37,2,0,7,0,False,37,2,0,7,0,False
+Villanova,golf,Men,read again,8,0,0,1,0,False,10,0,0,2,0,False
+Virginia,baseball,Men,read again,41,0,0,8,0,False,41,0,0,8,0,False
+Virginia,lacrosse,Men,read again,44,0,0,8,0,False,44,0,0,8,0,False
+Virginia,lacrosse,Women,read again,37,0,0,7,0,False,37,0,0,7,0,False
+Virginia,soccer,Women,read again,30,2,0,6,0,False,30,2,0,6,0,False
+Virginia,softball,Women,read again,23,0,0,4,0,False,23,0,0,4,0,False
+Virginia,tennis,Men,read again,10,5,0,2,3,True,10,5,0,2,3,True
+Virginia,tennis,Women,read again,9,7,0,1,6,True,9,6,0,1,5,True
+Virginia State,golf,Men,read again,6,1,2,1,0,False,8,2,0,1,1,True
+Virginia State,tennis,Men,read again,8,3,0,1,2,True,8,3,0,1,2,True
+Virginia State,tennis,Women,read again,8,3,0,1,2,True,8,3,0,1,2,True
+Virginia Tech,baseball,Men,read again,36,0,1,7,0,False,36,0,0,7,0,False
+Virginia Tech,lacrosse,Women,read again,35,0,0,7,0,False,35,0,0,7,0,False
+Virginia Tech,softball,Women,read again,25,0,0,5,0,False,25,0,0,5,0,False
+Virginia Tech,track_indoor,Men,read again,41,10,1,8,2,True,41,11,0,8,3,True
+Virginia Tech,track_outdoor,Men,read again,41,10,1,8,2,True,41,11,0,8,3,True
+Virginia Union,bowling,Women,read again,5,0,2,1,0,False,5,0,1,1,0,False
+Virginia Union,golf,Men,read again,5,3,0,1,2,True,4,3,0,1,2,True
+Virginia Union,tennis,Women,read again,7,1,0,1,0,False,7,1,0,1,0,False
+Walsh,golf,Men,read again,13,4,0,2,2,True,13,3,0,2,1,True
+Walsh,golf,Women,read again,8,1,0,1,0,False,5,2,0,1,1,True
+Washington,golf,Men,read again,7,4,0,1,3,True,8,5,0,1,4,True
+Washington,tennis,Women,read again,10,9,0,2,7,True,9,8,0,1,7,True
+Washington St.,golf,Women,read again,5,0,5,1,,,6,3,0,1,2,True
+Washington and Jefferson,golf,Men,read again,24,2,0,4,0,False,23,3,0,4,0,False
+Washington and Jefferson,golf,Women,read again,7,0,0,1,0,False,8,0,0,1,0,False
+Washington and Jefferson,tennis,Men,read again,14,0,0,2,0,False,14,0,0,2,0,False
+Washington and Jefferson,tennis,Women,read again,16,0,0,3,0,False,16,0,0,3,0,False
+Wayne State Michigan,golf,Women,read again,5,4,0,1,3,True,6,4,0,1,3,True
+Wayne State Michigan,tennis,Men,read again,9,7,0,1,6,True,10,8,0,2,6,True
+Wayne State Michigan,tennis,Women,read again,8,7,0,1,6,True,8,7,0,1,6,True
+Weber St.,golf,Men,read again,10,2,0,2,0,False,10,2,0,2,0,False
+Weber St.,golf,Women,read again,7,2,0,1,1,True,10,1,0,2,0,False
+Weber St.,tennis,Men,read again,9,8,0,1,7,True,9,8,0,1,7,True
+Weber St.,tennis,Women,read again,8,6,0,1,5,True,8,6,0,1,5,True
+West Alabama,tennis,Men,read again,14,10,2,2,8,True,14,10,2,2,8,True
+West Alabama,tennis,Women,read again,10,7,3,2,5,True,10,7,3,2,5,True
+West Ga.,track_indoor,Men,read again,56,0,5,11,0,False,56,0,3,11,0,False
+West Ga.,track_indoor,Women,read again,40,1,4,8,0,False,39,1,2,7,0,False
+West Ga.,track_outdoor,Men,read again,56,0,5,11,0,False,56,0,3,11,0,False
+West Ga.,track_outdoor,Women,read again,40,1,4,8,0,False,39,1,2,7,0,False
+West Virginia,golf,Men,read again,10,1,0,2,0,False,10,0,0,2,0,False
+Western Caro.,golf,Men,read again,11,0,0,2,0,False,10,1,0,2,0,False
+Western Ky.,tennis,Women,read again,8,6,0,1,5,True,8,6,0,1,5,True
+Western Mich.,basketball,Men,read again,14,3,0,2,1,True,14,4,0,2,2,True
+Western Mich.,golf,Women,read again,8,2,0,1,1,True,9,2,0,1,1,True
+Western Mich.,tennis,Women,read again,8,6,0,1,5,True,9,6,0,1,5,True
+Western New Mexico,track_outdoor,Men,read again,14,0,0,2,0,False,14,0,0,2,0,False
+Western New Mexico,track_outdoor,Women,read again,12,0,0,2,0,False,12,0,0,2,0,False
+Western Washington,golf,Women,read again,3,2,0,1,1,True,6,2,0,1,1,True
+Western Washington,track_indoor,Men,read again,78,0,0,15,0,False,78,0,0,15,0,False
+Western Washington,track_indoor,Women,read again,50,1,0,10,0,False,50,1,0,10,0,False
+Western Washington,track_outdoor,Men,read again,78,0,0,15,0,False,78,0,0,15,0,False
+Western Washington,track_outdoor,Women,read again,50,1,0,10,0,False,50,1,0,10,0,False
+Wheeling,golf,Men,read again,18,15,0,3,12,True,16,12,0,3,9,True
+Wheeling,golf,Women,read again,7,2,0,1,1,True,5,1,0,1,0,False
+Whittier,tennis,Men,read again,11,4,1,2,2,True,11,4,1,2,2,True
+Whittier,tennis,Women,read again,8,2,0,1,1,True,8,2,0,1,1,True
+Wichita St.,tennis,Men,read again,9,8,0,1,7,True,9,8,0,1,7,True
+William & Mary,golf,Men,read again,8,0,0,1,0,False,9,0,0,1,0,False
+William & Mary,golf,Women,read again,9,1,0,1,0,False,8,0,0,1,0,False
+William Peace,tennis,Men,read again,6,0,0,1,0,False,6,0,0,1,0,False
+Williams,golf,Men,read again,10,0,0,2,0,False,10,0,0,2,0,False
+Wisconsin,golf,Men,read again,6,1,0,1,0,False,9,1,0,1,0,False
+Wisconsin,golf,Women,read again,7,1,0,1,0,False,9,1,0,1,0,False
+Wooster,tennis,Women,read again,7,2,0,1,1,True,11,3,0,2,1,True
+Wyoming,golf,Men,read again,6,0,0,1,0,False,6,0,0,1,0,False
+Xavier,golf,Men,read again,10,1,0,2,0,False,11,1,0,2,0,False
+Xavier,golf,Women,read again,8,4,0,1,3,True,7,3,0,1,2,True
+Yale,golf,Women,read again,8,2,0,1,1,True,9,0,0,1,0,False
+York College NY,tennis,Men,read again,9,1,0,1,0,False,9,1,0,1,0,False
+Youngstown St.,golf,Men,read again,9,0,0,1,0,False,9,0,0,1,0,False
+Youngstown St.,golf,Women,read again,9,4,0,1,3,True,9,3,0,1,2,True

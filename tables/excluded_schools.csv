@@ -1,0 +1,8 @@
+school,teams,teams_over,pct_teams,over_if_unknown_counted,over_if_half_exempt,listings,foreign,unknown,places_over,pct_foreign_of_known,basis
+Air Force,26,0,0.0,0,0.0,819,1,8,0,0.1,listed hometowns; not citizenship; cap not in force
+Army West Point,25,0,0.0,0,0.0,1069,1,22,0,0.1,listed hometowns; not citizenship; cap not in force
+Coast Guard,21,0,0.0,0,0.0,692,9,16,0,1.3,listed hometowns; not citizenship; cap not in force
+Grove City,24,0,0.0,0,0.0,681,3,2,0,0.4,listed hometowns; not citizenship; cap not in force
+Hillsdale,16,2,12.5,2,1.2,467,21,0,5,4.5,listed hometowns; not citizenship; cap not in force
+Navy,27,0,0.0,0,0.0,1281,4,0,0,0.3,listed hometowns; not citizenship; cap not in force
+Simon Fraser,15,15,100.0,15,14.7,305,274,6,222,91.6,listed hometowns; not citizenship; cap not in force

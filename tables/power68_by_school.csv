@@ -1,0 +1,69 @@
+home,school,teams,teams_over,pct_teams,over_if_unknown_counted,listings,foreign,unknown,places_over,pct_foreign_of_known,basis
+Atlantic Coast Conference,Boston College,27,9,33.3,9,693,85,3,23,12.3,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,California,26,12,46.2,12,745,125,4,46,16.9,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Clemson,19,6,31.6,10,545,68,81,31,14.7,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Duke,25,10,40.0,10,724,81,5,21,11.3,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Florida St.,19,8,42.1,9,487,82,3,33,16.9,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Georgia Tech,12,5,41.7,5,313,27,1,13,8.7,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Louisville,21,12,57.1,13,568,93,3,33,16.5,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Miami (FL),14,9,64.3,9,383,85,1,43,22.3,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,NC State,20,8,40.0,8,546,73,0,31,13.4,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,North Carolina,26,5,19.2,5,743,67,0,16,9.0,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Notre Dame,22,4,18.2,5,684,40,4,8,5.9,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Pittsburgh,17,6,35.3,9,509,70,36,26,14.8,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,SMU,16,7,43.8,7,412,66,3,23,16.1,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Stanford,30,5,16.7,5,747,90,2,26,12.1,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Syracuse,17,8,47.1,9,541,104,15,47,19.8,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Virginia,23,7,30.4,7,718,69,0,19,9.6,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Virginia Tech,20,12,60.0,13,522,86,2,39,16.5,listed hometowns; not citizenship; cap not in force
+Atlantic Coast Conference,Wake Forest,16,7,43.8,7,418,63,0,17,15.1,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Arizona,20,8,40.0,10,481,75,8,35,15.9,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Arizona St.,24,13,54.2,13,581,126,6,70,21.9,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,BYU,19,4,21.1,4,523,32,1,9,6.1,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Baylor,17,6,35.3,6,487,52,0,21,10.7,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Cincinnati,16,2,12.5,9,430,24,130,6,8.0,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Colorado,13,5,38.5,5,315,40,1,12,12.7,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Houston,15,4,26.7,4,421,60,3,28,14.4,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Iowa St.,16,6,37.5,6,442,60,0,22,13.6,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Kansas,16,6,37.5,6,466,61,4,16,13.2,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Kansas St.,14,7,50.0,7,404,66,1,34,16.4,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Oklahoma St.,14,7,50.0,7,453,58,0,22,12.8,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,TCU,19,9,47.4,9,503,85,2,42,17.0,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Texas Tech,15,9,60.0,9,385,78,0,42,20.3,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,UCF,15,7,46.7,7,428,96,0,48,22.4,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,Utah,16,8,50.0,8,449,64,2,20,14.3,listed hometowns; not citizenship; cap not in force
+Big 12 Conference,West Virginia,16,7,43.8,7,499,79,1,32,15.9,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Illinois,19,10,52.6,10,467,83,0,42,17.8,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Indiana,22,6,27.3,6,647,71,3,12,11.0,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Iowa,20,5,25.0,5,579,65,0,18,11.2,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Maryland,19,6,31.6,6,545,61,1,24,11.2,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Michigan,27,7,25.9,7,834,108,4,30,13.0,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Michigan St.,21,7,33.3,8,601,68,7,30,11.4,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Minnesota,21,7,33.3,8,605,76,9,19,12.8,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Nebraska,21,6,28.6,6,538,77,1,27,14.3,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Northwestern,20,9,45.0,9,525,65,1,17,12.4,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Ohio St.,28,10,35.7,11,790,99,20,34,12.9,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Oregon,18,11,61.1,11,478,71,1,29,14.9,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Penn St.,27,12,44.4,12,738,101,8,41,13.8,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Purdue,18,3,16.7,8,462,42,77,13,10.9,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Rutgers,22,7,31.8,7,707,80,0,25,11.3,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Southern California,21,9,42.9,9,568,82,0,27,14.4,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,UCLA,23,5,21.7,6,634,59,43,8,10.0,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Washington,19,9,47.4,9,508,81,0,28,15.9,listed hometowns; not citizenship; cap not in force
+Big Ten Conference,Wisconsin,21,10,47.6,10,577,78,16,23,13.9,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Alabama,17,7,41.2,7,501,79,12,33,16.2,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Arkansas,13,7,53.8,7,373,58,0,24,15.5,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Auburn,19,10,52.6,10,535,85,10,36,16.2,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Florida,19,11,57.9,11,491,94,1,50,19.2,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Georgia,19,7,36.8,7,485,55,5,21,11.5,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Kentucky,17,6,35.3,6,497,68,1,31,13.7,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,LSU,17,9,52.9,9,408,93,0,57,22.8,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Mississippi St.,14,8,57.1,8,370,65,0,31,17.6,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Missouri,18,8,44.4,8,478,56,0,22,11.7,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Oklahoma,19,8,42.1,9,512,77,1,29,15.1,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Ole Miss,15,6,40.0,6,408,51,0,20,12.5,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,South Carolina,19,8,42.1,9,519,68,13,26,13.4,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Tennessee,18,11,61.1,11,504,112,3,57,22.4,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Texas,16,9,56.2,10,474,82,6,30,17.5,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Texas A&M,18,7,38.9,7,528,70,1,23,13.3,listed hometowns; not citizenship; cap not in force
+Southeastern Conference,Vanderbilt,15,4,26.7,4,392,32,0,6,8.2,listed hometowns; not citizenship; cap not in force

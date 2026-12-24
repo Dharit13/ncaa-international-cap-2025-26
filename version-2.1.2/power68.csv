@@ -1,0 +1,8 @@
+scenario,teams,teams_over,pct_teams,places_over
+Indoor track left out,1295,509.0,39.31,1864.0
+"Indoor track left out, unknown origins counted as international",1295,546.0,42.16,2347.0
+All teams,1423,563.0,39.56,2074.0
+"Corrected build, indoor track left out",1318,522.0,39.61,1906.0
+"Corrected build, indoor track left out, unknown origins counted as international",1318,565.0,42.87,2496.0
+"Corrected build, indoor track left out, unknown origins filled at the usual rate",1318,533.45,40.47,1952.04
+"Corrected build, indoor track left out, shares by sport from the Breaking Strides chart",1318,545.52,41.39,1996.65

@@ -1,0 +1,673 @@
+division,sport_display,sport_slug,gender,role,year,n_international,n_total
+D1,Men's Baseball,baseball,men,student_athlete,2022,156,11595
+D1,Men's Baseball,baseball,men,student_athlete,2023,157,11671
+D1,Men's Baseball,baseball,men,student_athlete,2024,148,12304
+D1,Men's Baseball,baseball,men,student_athlete,2025,164,12607
+D1,Men's Baseball,baseball,men,student_athlete,2026,142,11966
+D1,Men's Basketball,basketball,men,student_athlete,2022,525,5617
+D1,Men's Basketball,basketball,men,student_athlete,2023,528,5516
+D1,Men's Basketball,basketball,men,student_athlete,2024,484,5607
+D1,Men's Basketball,basketball,men,student_athlete,2025,472,5769
+D1,Men's Basketball,basketball,men,student_athlete,2026,538,5629
+D1,Men's Cross Country,,men,student_athlete,2022,308,5032
+D1,Men's Cross Country,,men,student_athlete,2023,330,5021
+D1,Men's Cross Country,,men,student_athlete,2024,295,5195
+D1,Men's Cross Country,,men,student_athlete,2025,282,5354
+D1,Men's Cross Country,,men,student_athlete,2026,281,4935
+D1,Men's Fencing,fencing,men,student_athlete,2022,26,386
+D1,Men's Fencing,fencing,men,student_athlete,2023,45,384
+D1,Men's Fencing,fencing,men,student_athlete,2024,37,399
+D1,Men's Fencing,fencing,men,student_athlete,2025,47,423
+D1,Men's Fencing,fencing,men,student_athlete,2026,45,395
+D1,Men's Football,football,men,student_athlete,2022,232,30706
+D1,Men's Football,football,men,student_athlete,2023,303,30722
+D1,Men's Football,football,men,student_athlete,2024,261,33353
+D1,Men's Football,football,men,student_athlete,2025,260,34938
+D1,Men's Football,football,men,student_athlete,2026,271,35888
+D1,Men's Golf,golf,men,student_athlete,2022,484,2937
+D1,Men's Golf,golf,men,student_athlete,2023,505,2868
+D1,Men's Golf,golf,men,student_athlete,2024,486,2949
+D1,Men's Golf,golf,men,student_athlete,2025,474,2952
+D1,Men's Golf,golf,men,student_athlete,2026,422,2791
+D1,Men's Gymnastics,gymnastics,men,student_athlete,2022,12,250
+D1,Men's Gymnastics,gymnastics,men,student_athlete,2023,9,249
+D1,Men's Gymnastics,gymnastics,men,student_athlete,2024,7,259
+D1,Men's Gymnastics,gymnastics,men,student_athlete,2025,10,251
+D1,Men's Gymnastics,gymnastics,men,student_athlete,2026,6,239
+D1,Men's Ice Hockey,ice_hockey,men,student_athlete,2022,255,1125
+D1,Men's Ice Hockey,ice_hockey,men,student_athlete,2023,264,1107
+D1,Men's Ice Hockey,ice_hockey,men,student_athlete,2024,261,1161
+D1,Men's Ice Hockey,ice_hockey,men,student_athlete,2025,274,1171
+D1,Men's Ice Hockey,ice_hockey,men,student_athlete,2026,285,1229
+D1,Men's Indoor Track,track_indoor,men,student_athlete,2022,660,10369
+D1,Men's Indoor Track,track_indoor,men,student_athlete,2023,695,10516
+D1,Men's Indoor Track,track_indoor,men,student_athlete,2024,588,11156
+D1,Men's Indoor Track,track_indoor,men,student_athlete,2025,608,11454
+D1,Men's Indoor Track,track_indoor,men,student_athlete,2026,596,11128
+D1,Men's Lacrosse,lacrosse,men,student_athlete,2022,120,3549
+D1,Men's Lacrosse,lacrosse,men,student_athlete,2023,133,3547
+D1,Men's Lacrosse,lacrosse,men,student_athlete,2024,120,3733
+D1,Men's Lacrosse,lacrosse,men,student_athlete,2025,125,3776
+D1,Men's Lacrosse,lacrosse,men,student_athlete,2026,119,3708
+D1,Men's Outdoor Track,track_outdoor,men,student_athlete,2022,715,11387
+D1,Men's Outdoor Track,track_outdoor,men,student_athlete,2023,771,11399
+D1,Men's Outdoor Track,track_outdoor,men,student_athlete,2024,647,12174
+D1,Men's Outdoor Track,track_outdoor,men,student_athlete,2025,656,12399
+D1,Men's Outdoor Track,track_outdoor,men,student_athlete,2026,609,12045
+D1,Men's Rifle,,men,student_athlete,2022,4,87
+D1,Men's Rifle,,men,student_athlete,2023,5,88
+D1,Men's Rifle,,men,student_athlete,2024,6,87
+D1,Men's Rifle,,men,student_athlete,2025,3,77
+D1,Men's Rifle,,men,student_athlete,2026,5,67
+D1,Men's Skiing,,men,student_athlete,2022,45,145
+D1,Men's Skiing,,men,student_athlete,2023,48,160
+D1,Men's Skiing,,men,student_athlete,2024,43,145
+D1,Men's Skiing,,men,student_athlete,2025,36,148
+D1,Men's Skiing,,men,student_athlete,2026,51,139
+D1,Men's Soccer,soccer,men,student_athlete,2022,1327,6392
+D1,Men's Soccer,soccer,men,student_athlete,2023,1383,6441
+D1,Men's Soccer,soccer,men,student_athlete,2024,1272,6607
+D1,Men's Soccer,soccer,men,student_athlete,2025,1327,6901
+D1,Men's Soccer,soccer,men,student_athlete,2026,1387,6954
+D1,Men's Swimming,swimming,men,student_athlete,2022,348,3825
+D1,Men's Swimming,swimming,men,student_athlete,2023,358,3821
+D1,Men's Swimming,swimming,men,student_athlete,2024,356,3790
+D1,Men's Swimming,swimming,men,student_athlete,2025,349,3940
+D1,Men's Swimming,swimming,men,student_athlete,2026,325,3731
+D1,Men's Tennis,tennis,men,student_athlete,2022,1009,2393
+D1,Men's Tennis,tennis,men,student_athlete,2023,961,2370
+D1,Men's Tennis,tennis,men,student_athlete,2024,899,2395
+D1,Men's Tennis,tennis,men,student_athlete,2025,875,2420
+D1,Men's Tennis,tennis,men,student_athlete,2026,800,2311
+D1,Men's Volleyball,,men,student_athlete,2022,39,526
+D1,Men's Volleyball,,men,student_athlete,2023,40,528
+D1,Men's Volleyball,,men,student_athlete,2024,34,537
+D1,Men's Volleyball,,men,student_athlete,2025,35,539
+D1,Men's Volleyball,,men,student_athlete,2026,53,561
+D1,Men's Water Polo,,men,student_athlete,2022,84,667
+D1,Men's Water Polo,,men,student_athlete,2023,92,692
+D1,Men's Water Polo,,men,student_athlete,2024,67,656
+D1,Men's Water Polo,,men,student_athlete,2025,77,714
+D1,Men's Water Polo,,men,student_athlete,2026,96,678
+D1,Men's Wrestling,wrestling,men,student_athlete,2022,5,2499
+D1,Men's Wrestling,wrestling,men,student_athlete,2023,2,2509
+D1,Men's Wrestling,wrestling,men,student_athlete,2024,3,2537
+D1,Men's Wrestling,wrestling,men,student_athlete,2025,3,2622
+D1,Men's Wrestling,wrestling,men,student_athlete,2026,4,2446
+D1,Women's Acrobat and Tumbling,,women,student_athlete,2022,0,168
+D1,Women's Acrobat and Tumbling,,women,student_athlete,2023,0,153
+D1,Women's Acrobat and Tumbling,,women,student_athlete,2024,0,214
+D1,Women's Acrobat and Tumbling,,women,student_athlete,2025,0,317
+D1,Women's Acrobat and Tumbling,,women,student_athlete,2026,0,399
+D1,Women's Basketball,basketball,women,student_athlete,2022,492,5239
+D1,Women's Basketball,basketball,women,student_athlete,2023,515,5040
+D1,Women's Basketball,basketball,women,student_athlete,2024,493,5048
+D1,Women's Basketball,basketball,women,student_athlete,2025,520,5153
+D1,Women's Basketball,basketball,women,student_athlete,2026,617,5126
+D1,Women's Beach Volleyball,,women,student_athlete,2022,75,1112
+D1,Women's Beach Volleyball,,women,student_athlete,2023,84,1156
+D1,Women's Beach Volleyball,,women,student_athlete,2024,93,1269
+D1,Women's Beach Volleyball,,women,student_athlete,2025,96,1284
+D1,Women's Beach Volleyball,,women,student_athlete,2026,79,1278
+D1,Women's Bowling,,women,student_athlete,2022,10,331
+D1,Women's Bowling,,women,student_athlete,2023,14,322
+D1,Women's Bowling,,women,student_athlete,2024,14,349
+D1,Women's Bowling,,women,student_athlete,2025,15,360
+D1,Women's Bowling,,women,student_athlete,2026,9,352
+D1,Women's Cross Country,,women,student_athlete,2022,382,5896
+D1,Women's Cross Country,,women,student_athlete,2023,407,5789
+D1,Women's Cross Country,,women,student_athlete,2024,412,6071
+D1,Women's Cross Country,,women,student_athlete,2025,421,6338
+D1,Women's Cross Country,,women,student_athlete,2026,404,5675
+D1,Women's Equestrian,,women,student_athlete,2022,15,758
+D1,Women's Equestrian,,women,student_athlete,2023,9,745
+D1,Women's Equestrian,,women,student_athlete,2024,11,741
+D1,Women's Equestrian,,women,student_athlete,2025,11,756
+D1,Women's Equestrian,,women,student_athlete,2026,6,709
+D1,Women's Fencing,fencing,women,student_athlete,2022,46,461
+D1,Women's Fencing,fencing,women,student_athlete,2023,57,478
+D1,Women's Fencing,fencing,women,student_athlete,2024,58,446
+D1,Women's Fencing,fencing,women,student_athlete,2025,71,474
+D1,Women's Fencing,fencing,women,student_athlete,2026,58,447
+D1,Women's Field Hockey,,women,student_athlete,2022,265,1873
+D1,Women's Field Hockey,,women,student_athlete,2023,335,1904
+D1,Women's Field Hockey,,women,student_athlete,2024,320,1920
+D1,Women's Field Hockey,,women,student_athlete,2025,336,1964
+D1,Women's Field Hockey,,women,student_athlete,2026,330,1983
+D1,Women's Golf,golf,women,student_athlete,2022,540,2221
+D1,Women's Golf,golf,women,student_athlete,2023,557,2238
+D1,Women's Golf,golf,women,student_athlete,2024,523,2247
+D1,Women's Golf,golf,women,student_athlete,2025,522,2263
+D1,Women's Golf,golf,women,student_athlete,2026,490,2279
+D1,Women's Gymnastics,gymnastics,women,student_athlete,2022,50,1243
+D1,Women's Gymnastics,gymnastics,women,student_athlete,2023,39,1245
+D1,Women's Gymnastics,gymnastics,women,student_athlete,2024,38,1255
+D1,Women's Gymnastics,gymnastics,women,student_athlete,2025,33,1266
+D1,Women's Gymnastics,gymnastics,women,student_athlete,2026,40,1205
+D1,Women's Ice Hockey,ice_hockey,women,student_athlete,2022,177,621
+D1,Women's Ice Hockey,ice_hockey,women,student_athlete,2023,187,618
+D1,Women's Ice Hockey,ice_hockey,women,student_athlete,2024,189,658
+D1,Women's Ice Hockey,ice_hockey,women,student_athlete,2025,184,654
+D1,Women's Ice Hockey,ice_hockey,women,student_athlete,2026,184,748
+D1,Women's Indoor Track,track_indoor,women,student_athlete,2022,898,13404
+D1,Women's Indoor Track,track_indoor,women,student_athlete,2023,993,13339
+D1,Women's Indoor Track,track_indoor,women,student_athlete,2024,940,13990
+D1,Women's Indoor Track,track_indoor,women,student_athlete,2025,1005,14429
+D1,Women's Indoor Track,track_indoor,women,student_athlete,2026,970,13894
+D1,Women's Lacrosse,lacrosse,women,student_athlete,2022,65,4041
+D1,Women's Lacrosse,lacrosse,women,student_athlete,2023,69,4146
+D1,Women's Lacrosse,lacrosse,women,student_athlete,2024,67,4261
+D1,Women's Lacrosse,lacrosse,women,student_athlete,2025,53,4343
+D1,Women's Lacrosse,lacrosse,women,student_athlete,2026,81,4503
+D1,Women's Outdoor Track,track_outdoor,women,student_athlete,2022,956,13672
+D1,Women's Outdoor Track,track_outdoor,women,student_athlete,2023,1030,13597
+D1,Women's Outdoor Track,track_outdoor,women,student_athlete,2024,986,14274
+D1,Women's Outdoor Track,track_outdoor,women,student_athlete,2025,1030,14593
+D1,Women's Outdoor Track,track_outdoor,women,student_athlete,2026,984,14068
+D1,Women's Rifle,,women,student_athlete,2022,1,68
+D1,Women's Rifle,,women,student_athlete,2023,3,58
+D1,Women's Rifle,,women,student_athlete,2024,1,59
+D1,Women's Rifle,,women,student_athlete,2025,1,66
+D1,Women's Rifle,,women,student_athlete,2026,5,57
+D1,Women's Rowing,rowing,women,student_athlete,2022,297,5069
+D1,Women's Rowing,rowing,women,student_athlete,2023,336,5079
+D1,Women's Rowing,rowing,women,student_athlete,2024,344,5327
+D1,Women's Rowing,rowing,women,student_athlete,2025,349,5375
+D1,Women's Rowing,rowing,women,student_athlete,2026,362,5159
+D1,Women's Rugby,,women,student_athlete,2022,14,281
+D1,Women's Rugby,,women,student_athlete,2023,12,380
+D1,Women's Rugby,,women,student_athlete,2024,10,381
+D1,Women's Rugby,,women,student_athlete,2025,9,389
+D1,Women's Rugby,,women,student_athlete,2026,24,477
+D1,Women's Skiing,,women,student_athlete,2022,46,138
+D1,Women's Skiing,,women,student_athlete,2023,44,140
+D1,Women's Skiing,,women,student_athlete,2024,45,144
+D1,Women's Skiing,,women,student_athlete,2025,33,159
+D1,Women's Skiing,,women,student_athlete,2026,51,148
+D1,Women's Soccer,soccer,women,student_athlete,2022,786,10225
+D1,Women's Soccer,soccer,women,student_athlete,2023,749,10205
+D1,Women's Soccer,soccer,women,student_athlete,2024,667,10471
+D1,Women's Soccer,soccer,women,student_athlete,2025,746,10901
+D1,Women's Soccer,soccer,women,student_athlete,2026,732,10536
+D1,Women's Softball,softball,women,student_athlete,2022,55,6704
+D1,Women's Softball,softball,women,student_athlete,2023,52,6737
+D1,Women's Softball,softball,women,student_athlete,2024,54,6982
+D1,Women's Softball,softball,women,student_athlete,2025,39,6956
+D1,Women's Softball,softball,women,student_athlete,2026,32,7130
+D1,Women's Stunt,,women,student_athlete,2023,0,56
+D1,Women's Stunt,,women,student_athlete,2024,0,154
+D1,Women's Stunt,,women,student_athlete,2025,0,203
+D1,Women's Stunt,,women,student_athlete,2026,0,236
+D1,Women's Swimming,swimming,women,student_athlete,2022,501,5886
+D1,Women's Swimming,swimming,women,student_athlete,2023,533,5863
+D1,Women's Swimming,swimming,women,student_athlete,2024,519,5874
+D1,Women's Swimming,swimming,women,student_athlete,2025,512,5858
+D1,Women's Swimming,swimming,women,student_athlete,2026,505,5558
+D1,Women's Tennis,tennis,women,student_athlete,2022,1111,2817
+D1,Women's Tennis,tennis,women,student_athlete,2023,1103,2781
+D1,Women's Tennis,tennis,women,student_athlete,2024,983,2806
+D1,Women's Tennis,tennis,women,student_athlete,2025,953,2787
+D1,Women's Tennis,tennis,women,student_athlete,2026,908,2745
+D1,Women's Triathlon,,women,student_athlete,2022,13,73
+D1,Women's Triathlon,,women,student_athlete,2023,12,71
+D1,Women's Triathlon,,women,student_athlete,2024,15,106
+D1,Women's Triathlon,,women,student_athlete,2025,12,146
+D1,Women's Triathlon,,women,student_athlete,2026,15,153
+D1,Women's Volleyball,volleyball,women,student_athlete,2022,314,5909
+D1,Women's Volleyball,volleyball,women,student_athlete,2023,345,5788
+D1,Women's Volleyball,volleyball,women,student_athlete,2024,321,6035
+D1,Women's Volleyball,volleyball,women,student_athlete,2025,338,6454
+D1,Women's Volleyball,volleyball,women,student_athlete,2026,377,6540
+D1,Women's Water Polo,,women,student_athlete,2022,88,785
+D1,Women's Water Polo,,women,student_athlete,2023,98,816
+D1,Women's Water Polo,,women,student_athlete,2024,75,778
+D1,Women's Water Polo,,women,student_athlete,2025,84,819
+D1,Women's Water Polo,,women,student_athlete,2026,88,784
+D1,Women's Wrestling,,women,student_athlete,2022,0,23
+D1,Women's Wrestling,,women,student_athlete,2023,0,33
+D1,Women's Wrestling,,women,student_athlete,2024,1,71
+D1,Women's Wrestling,,women,student_athlete,2025,1,91
+D1,Women's Wrestling,,women,student_athlete,2026,1,162
+D2,Men's Baseball,baseball,men,student_athlete,2022,151,11432
+D2,Men's Baseball,baseball,men,student_athlete,2023,127,11584
+D2,Men's Baseball,baseball,men,student_athlete,2024,126,11709
+D2,Men's Baseball,baseball,men,student_athlete,2025,83,11991
+D2,Men's Baseball,baseball,men,student_athlete,2026,72,11872
+D2,Men's Basketball,basketball,men,student_athlete,2022,257,5527
+D2,Men's Basketball,basketball,men,student_athlete,2023,242,5550
+D2,Men's Basketball,basketball,men,student_athlete,2024,198,5523
+D2,Men's Basketball,basketball,men,student_athlete,2025,160,5598
+D2,Men's Basketball,basketball,men,student_athlete,2026,140,5502
+D2,Men's Cross Country,,men,student_athlete,2022,201,3932
+D2,Men's Cross Country,,men,student_athlete,2023,168,4065
+D2,Men's Cross Country,,men,student_athlete,2024,149,4113
+D2,Men's Cross Country,,men,student_athlete,2025,161,4199
+D2,Men's Cross Country,,men,student_athlete,2026,109,4176
+D2,Men's Fencing,fencing,men,student_athlete,2022,5,25
+D2,Men's Fencing,fencing,men,student_athlete,2023,7,35
+D2,Men's Fencing,fencing,men,student_athlete,2024,3,33
+D2,Men's Fencing,fencing,men,student_athlete,2025,0,16
+D2,Men's Fencing,fencing,men,student_athlete,2026,1,20
+D2,Men's Football,football,men,student_athlete,2022,118,20163
+D2,Men's Football,football,men,student_athlete,2023,45,20250
+D2,Men's Football,football,men,student_athlete,2024,37,20689
+D2,Men's Football,football,men,student_athlete,2025,32,21197
+D2,Men's Football,football,men,student_athlete,2026,30,21095
+D2,Men's Golf,golf,men,student_athlete,2022,391,2375
+D2,Men's Golf,golf,men,student_athlete,2023,401,2370
+D2,Men's Golf,golf,men,student_athlete,2024,339,2352
+D2,Men's Golf,golf,men,student_athlete,2025,298,2294
+D2,Men's Golf,golf,men,student_athlete,2026,230,2307
+D2,Men's Ice Hockey,ice_hockey,men,student_athlete,2022,111,607
+D2,Men's Ice Hockey,ice_hockey,men,student_athlete,2023,142,643
+D2,Men's Ice Hockey,ice_hockey,men,student_athlete,2024,112,648
+D2,Men's Ice Hockey,ice_hockey,men,student_athlete,2025,115,650
+D2,Men's Ice Hockey,ice_hockey,men,student_athlete,2026,70,536
+D2,Men's Indoor Track,track_indoor,men,student_athlete,2022,306,6698
+D2,Men's Indoor Track,track_indoor,men,student_athlete,2023,278,7175
+D2,Men's Indoor Track,track_indoor,men,student_athlete,2024,259,7803
+D2,Men's Indoor Track,track_indoor,men,student_athlete,2025,263,8300
+D2,Men's Indoor Track,track_indoor,men,student_athlete,2026,205,8667
+D2,Men's Lacrosse,lacrosse,men,student_athlete,2022,173,3393
+D2,Men's Lacrosse,lacrosse,men,student_athlete,2023,165,3526
+D2,Men's Lacrosse,lacrosse,men,student_athlete,2024,127,3901
+D2,Men's Lacrosse,lacrosse,men,student_athlete,2025,98,3752
+D2,Men's Lacrosse,lacrosse,men,student_athlete,2026,71,3778
+D2,Men's Outdoor Track,track_outdoor,men,student_athlete,2022,338,7987
+D2,Men's Outdoor Track,track_outdoor,men,student_athlete,2023,308,8475
+D2,Men's Outdoor Track,track_outdoor,men,student_athlete,2024,274,9110
+D2,Men's Outdoor Track,track_outdoor,men,student_athlete,2025,279,9532
+D2,Men's Outdoor Track,track_outdoor,men,student_athlete,2026,224,9798
+D2,Men's Rifle,,men,student_athlete,2022,0,9
+D2,Men's Rifle,,men,student_athlete,2023,1,9
+D2,Men's Rifle,,men,student_athlete,2024,2,5
+D2,Men's Rifle,,men,student_athlete,2025,1,5
+D2,Men's Rifle,,men,student_athlete,2026,1,8
+D2,Men's Skiing,,men,student_athlete,2022,28,62
+D2,Men's Skiing,,men,student_athlete,2023,23,65
+D2,Men's Skiing,,men,student_athlete,2024,20,72
+D2,Men's Skiing,,men,student_athlete,2025,18,66
+D2,Men's Skiing,,men,student_athlete,2026,8,62
+D2,Men's Soccer,soccer,men,student_athlete,2022,1705,7414
+D2,Men's Soccer,soccer,men,student_athlete,2023,1681,7563
+D2,Men's Soccer,soccer,men,student_athlete,2024,1337,7578
+D2,Men's Soccer,soccer,men,student_athlete,2025,1034,7922
+D2,Men's Soccer,soccer,men,student_athlete,2026,869,7858
+D2,Men's Swimming,swimming,men,student_athlete,2022,209,1732
+D2,Men's Swimming,swimming,men,student_athlete,2023,216,1778
+D2,Men's Swimming,swimming,men,student_athlete,2024,216,1832
+D2,Men's Swimming,swimming,men,student_athlete,2025,220,1777
+D2,Men's Swimming,swimming,men,student_athlete,2026,223,1739
+D2,Men's Tennis,tennis,men,student_athlete,2022,769,1642
+D2,Men's Tennis,tennis,men,student_athlete,2023,804,1690
+D2,Men's Tennis,tennis,men,student_athlete,2024,664,1630
+D2,Men's Tennis,tennis,men,student_athlete,2025,578,1597
+D2,Men's Tennis,tennis,men,student_athlete,2026,451,1538
+D2,Men's Volleyball,,men,student_athlete,2022,20,531
+D2,Men's Volleyball,,men,student_athlete,2023,16,601
+D2,Men's Volleyball,,men,student_athlete,2024,27,677
+D2,Men's Volleyball,,men,student_athlete,2025,26,696
+D2,Men's Volleyball,,men,student_athlete,2026,16,754
+D2,Men's Water Polo,,men,student_athlete,2022,26,186
+D2,Men's Water Polo,,men,student_athlete,2023,26,169
+D2,Men's Water Polo,,men,student_athlete,2024,16,179
+D2,Men's Water Polo,,men,student_athlete,2025,28,159
+D2,Men's Water Polo,,men,student_athlete,2026,18,154
+D2,Men's Wrestling,wrestling,men,student_athlete,2022,21,2353
+D2,Men's Wrestling,wrestling,men,student_athlete,2023,3,2317
+D2,Men's Wrestling,wrestling,men,student_athlete,2024,8,2483
+D2,Men's Wrestling,wrestling,men,student_athlete,2025,3,2486
+D2,Men's Wrestling,wrestling,men,student_athlete,2026,7,2745
+D2,Women's Acrobat and Tumbling,,women,student_athlete,2022,6,574
+D2,Women's Acrobat and Tumbling,,women,student_athlete,2023,7,667
+D2,Women's Acrobat and Tumbling,,women,student_athlete,2024,7,775
+D2,Women's Acrobat and Tumbling,,women,student_athlete,2025,6,774
+D2,Women's Acrobat and Tumbling,,women,student_athlete,2026,14,734
+D2,Women's Basketball,basketball,women,student_athlete,2022,212,4868
+D2,Women's Basketball,basketball,women,student_athlete,2023,214,4798
+D2,Women's Basketball,basketball,women,student_athlete,2024,172,4786
+D2,Women's Basketball,basketball,women,student_athlete,2025,144,4763
+D2,Women's Basketball,basketball,women,student_athlete,2026,121,4646
+D2,Women's Beach Volleyball,,women,student_athlete,2022,15,299
+D2,Women's Beach Volleyball,,women,student_athlete,2023,16,334
+D2,Women's Beach Volleyball,,women,student_athlete,2024,14,403
+D2,Women's Beach Volleyball,,women,student_athlete,2025,10,421
+D2,Women's Beach Volleyball,,women,student_athlete,2026,7,434
+D2,Women's Bowling,,women,student_athlete,2022,11,319
+D2,Women's Bowling,,women,student_athlete,2023,10,368
+D2,Women's Bowling,,women,student_athlete,2024,9,349
+D2,Women's Bowling,,women,student_athlete,2025,8,372
+D2,Women's Bowling,,women,student_athlete,2026,2,373
+D2,Women's Cross Country,,women,student_athlete,2022,186,3776
+D2,Women's Cross Country,,women,student_athlete,2023,154,3739
+D2,Women's Cross Country,,women,student_athlete,2024,126,3637
+D2,Women's Cross Country,,women,student_athlete,2025,139,3761
+D2,Women's Cross Country,,women,student_athlete,2026,121,3816
+D2,Women's Equestrian,,women,student_athlete,2022,0,61
+D2,Women's Equestrian,,women,student_athlete,2023,0,62
+D2,Women's Equestrian,,women,student_athlete,2024,0,60
+D2,Women's Equestrian,,women,student_athlete,2025,0,69
+D2,Women's Equestrian,,women,student_athlete,2026,0,43
+D2,Women's Fencing,fencing,women,student_athlete,2022,1,23
+D2,Women's Fencing,fencing,women,student_athlete,2023,4,25
+D2,Women's Fencing,fencing,women,student_athlete,2024,3,27
+D2,Women's Fencing,fencing,women,student_athlete,2025,1,9
+D2,Women's Fencing,fencing,women,student_athlete,2026,2,9
+D2,Women's Field Hockey,,women,student_athlete,2022,67,952
+D2,Women's Field Hockey,,women,student_athlete,2023,119,1010
+D2,Women's Field Hockey,,women,student_athlete,2024,94,971
+D2,Women's Field Hockey,,women,student_athlete,2025,79,968
+D2,Women's Field Hockey,,women,student_athlete,2026,67,899
+D2,Women's Golf,golf,women,student_athlete,2022,241,1654
+D2,Women's Golf,golf,women,student_athlete,2023,240,1641
+D2,Women's Golf,golf,women,student_athlete,2024,221,1585
+D2,Women's Golf,golf,women,student_athlete,2025,159,1584
+D2,Women's Golf,golf,women,student_athlete,2026,144,1553
+D2,Women's Gymnastics,gymnastics,women,student_athlete,2022,6,149
+D2,Women's Gymnastics,gymnastics,women,student_athlete,2023,10,156
+D2,Women's Gymnastics,gymnastics,women,student_athlete,2024,7,165
+D2,Women's Gymnastics,gymnastics,women,student_athlete,2025,9,151
+D2,Women's Gymnastics,gymnastics,women,student_athlete,2026,6,146
+D2,Women's Ice Hockey,ice_hockey,women,student_athlete,2022,61,293
+D2,Women's Ice Hockey,ice_hockey,women,student_athlete,2023,64,307
+D2,Women's Ice Hockey,ice_hockey,women,student_athlete,2024,36,270
+D2,Women's Ice Hockey,ice_hockey,women,student_athlete,2025,44,296
+D2,Women's Ice Hockey,ice_hockey,women,student_athlete,2026,31,254
+D2,Women's Indoor Track,track_indoor,women,student_athlete,2022,297,6560
+D2,Women's Indoor Track,track_indoor,women,student_athlete,2023,265,6836
+D2,Women's Indoor Track,track_indoor,women,student_athlete,2024,268,7135
+D2,Women's Indoor Track,track_indoor,women,student_athlete,2025,258,7280
+D2,Women's Indoor Track,track_indoor,women,student_athlete,2026,220,7380
+D2,Women's Lacrosse,lacrosse,women,student_athlete,2022,64,2906
+D2,Women's Lacrosse,lacrosse,women,student_athlete,2023,77,3089
+D2,Women's Lacrosse,lacrosse,women,student_athlete,2024,49,3066
+D2,Women's Lacrosse,lacrosse,women,student_athlete,2025,51,3227
+D2,Women's Lacrosse,lacrosse,women,student_athlete,2026,54,3177
+D2,Women's Outdoor Track,track_outdoor,women,student_athlete,2022,347,7876
+D2,Women's Outdoor Track,track_outdoor,women,student_athlete,2023,298,8076
+D2,Women's Outdoor Track,track_outdoor,women,student_athlete,2024,289,8308
+D2,Women's Outdoor Track,track_outdoor,women,student_athlete,2025,281,8280
+D2,Women's Outdoor Track,track_outdoor,women,student_athlete,2026,254,8407
+D2,Women's Rowing,rowing,women,student_athlete,2022,27,439
+D2,Women's Rowing,rowing,women,student_athlete,2023,19,394
+D2,Women's Rowing,rowing,women,student_athlete,2024,11,424
+D2,Women's Rowing,rowing,women,student_athlete,2025,13,341
+D2,Women's Rowing,rowing,women,student_athlete,2026,8,341
+D2,Women's Rugby,,women,student_athlete,2022,2,196
+D2,Women's Rugby,,women,student_athlete,2023,4,278
+D2,Women's Rugby,,women,student_athlete,2024,5,302
+D2,Women's Rugby,,women,student_athlete,2025,24,367
+D2,Women's Rugby,,women,student_athlete,2026,8,245
+D2,Women's Skiing,,women,student_athlete,2022,24,64
+D2,Women's Skiing,,women,student_athlete,2023,19,64
+D2,Women's Skiing,,women,student_athlete,2024,28,69
+D2,Women's Skiing,,women,student_athlete,2025,18,66
+D2,Women's Skiing,,women,student_athlete,2026,9,65
+D2,Women's Soccer,soccer,women,student_athlete,2022,492,7987
+D2,Women's Soccer,soccer,women,student_athlete,2023,570,8192
+D2,Women's Soccer,soccer,women,student_athlete,2024,492,8109
+D2,Women's Soccer,soccer,women,student_athlete,2025,418,8328
+D2,Women's Soccer,soccer,women,student_athlete,2026,340,8106
+D2,Women's Softball,softball,women,student_athlete,2022,67,6384
+D2,Women's Softball,softball,women,student_athlete,2023,46,6440
+D2,Women's Softball,softball,women,student_athlete,2024,41,6310
+D2,Women's Softball,softball,women,student_athlete,2025,20,6329
+D2,Women's Softball,softball,women,student_athlete,2026,21,6395
+D2,Women's Stunt,,women,student_athlete,2024,0,450
+D2,Women's Stunt,,women,student_athlete,2025,0,688
+D2,Women's Stunt,,women,student_athlete,2026,0,945
+D2,Women's Swimming,swimming,women,student_athlete,2022,225,2249
+D2,Women's Swimming,swimming,women,student_athlete,2023,217,2289
+D2,Women's Swimming,swimming,women,student_athlete,2024,179,2211
+D2,Women's Swimming,swimming,women,student_athlete,2025,175,2124
+D2,Women's Swimming,swimming,women,student_athlete,2026,168,2010
+D2,Women's Tennis,tennis,women,student_athlete,2022,700,1979
+D2,Women's Tennis,tennis,women,student_athlete,2023,772,2014
+D2,Women's Tennis,tennis,women,student_athlete,2024,685,1945
+D2,Women's Tennis,tennis,women,student_athlete,2025,522,1848
+D2,Women's Tennis,tennis,women,student_athlete,2026,415,1716
+D2,Women's Triathlon,,women,student_athlete,2022,26,105
+D2,Women's Triathlon,,women,student_athlete,2023,26,109
+D2,Women's Triathlon,,women,student_athlete,2024,33,130
+D2,Women's Triathlon,,women,student_athlete,2025,25,126
+D2,Women's Triathlon,,women,student_athlete,2026,18,107
+D2,Women's Volleyball,volleyball,women,student_athlete,2022,160,5323
+D2,Women's Volleyball,volleyball,women,student_athlete,2023,152,5290
+D2,Women's Volleyball,volleyball,women,student_athlete,2024,127,5341
+D2,Women's Volleyball,volleyball,women,student_athlete,2025,103,5537
+D2,Women's Volleyball,volleyball,women,student_athlete,2026,89,5468
+D2,Women's Water Polo,,women,student_athlete,2022,17,249
+D2,Women's Water Polo,,women,student_athlete,2023,21,225
+D2,Women's Water Polo,,women,student_athlete,2024,20,213
+D2,Women's Water Polo,,women,student_athlete,2025,15,182
+D2,Women's Water Polo,,women,student_athlete,2026,21,187
+D2,Women's Wrestling,,women,student_athlete,2022,13,311
+D2,Women's Wrestling,,women,student_athlete,2023,1,378
+D2,Women's Wrestling,,women,student_athlete,2024,6,523
+D2,Women's Wrestling,,women,student_athlete,2025,1,697
+D2,Women's Wrestling,,women,student_athlete,2026,1,789
+D3,Men's Baseball,baseball,men,student_athlete,2022,58,15230
+D3,Men's Baseball,baseball,men,student_athlete,2023,64,15378
+D3,Men's Baseball,baseball,men,student_athlete,2024,69,15883
+D3,Men's Baseball,baseball,men,student_athlete,2025,74,16470
+D3,Men's Baseball,baseball,men,student_athlete,2026,87,16399
+D3,Men's Basketball,basketball,men,student_athlete,2022,74,7976
+D3,Men's Basketball,basketball,men,student_athlete,2023,81,8018
+D3,Men's Basketball,basketball,men,student_athlete,2024,93,7945
+D3,Men's Basketball,basketball,men,student_athlete,2025,116,8006
+D3,Men's Basketball,basketball,men,student_athlete,2026,149,7776
+D3,Men's Cross Country,,men,student_athlete,2022,34,5754
+D3,Men's Cross Country,,men,student_athlete,2023,50,5630
+D3,Men's Cross Country,,men,student_athlete,2024,42,5716
+D3,Men's Cross Country,,men,student_athlete,2025,29,5766
+D3,Men's Cross Country,,men,student_athlete,2026,36,5712
+D3,Men's Fencing,fencing,men,student_athlete,2022,2,228
+D3,Men's Fencing,fencing,men,student_athlete,2023,5,219
+D3,Men's Fencing,fencing,men,student_athlete,2024,8,229
+D3,Men's Fencing,fencing,men,student_athlete,2025,9,236
+D3,Men's Fencing,fencing,men,student_athlete,2026,11,230
+D3,Men's Football,football,men,student_athlete,2022,57,26025
+D3,Men's Football,football,men,student_athlete,2023,73,26062
+D3,Men's Football,football,men,student_athlete,2024,72,26304
+D3,Men's Football,football,men,student_athlete,2025,77,27100
+D3,Men's Football,football,men,student_athlete,2026,82,26694
+D3,Men's Golf,golf,men,student_athlete,2022,75,3105
+D3,Men's Golf,golf,men,student_athlete,2023,82,3348
+D3,Men's Golf,golf,men,student_athlete,2024,87,3369
+D3,Men's Golf,golf,men,student_athlete,2025,108,3442
+D3,Men's Golf,golf,men,student_athlete,2026,127,3475
+D3,Men's Gymnastics,gymnastics,men,student_athlete,2022,0,24
+D3,Men's Gymnastics,gymnastics,men,student_athlete,2023,2,55
+D3,Men's Gymnastics,gymnastics,men,student_athlete,2024,1,74
+D3,Men's Gymnastics,gymnastics,men,student_athlete,2025,0,70
+D3,Men's Gymnastics,gymnastics,men,student_athlete,2026,1,81
+D3,Men's Ice Hockey,ice_hockey,men,student_athlete,2022,385,2712
+D3,Men's Ice Hockey,ice_hockey,men,student_athlete,2023,411,2638
+D3,Men's Ice Hockey,ice_hockey,men,student_athlete,2024,370,2644
+D3,Men's Ice Hockey,ice_hockey,men,student_athlete,2025,397,2737
+D3,Men's Ice Hockey,ice_hockey,men,student_athlete,2026,414,2767
+D3,Men's Indoor Track,track_indoor,men,student_athlete,2022,82,10169
+D3,Men's Indoor Track,track_indoor,men,student_athlete,2023,108,10755
+D3,Men's Indoor Track,track_indoor,men,student_athlete,2024,95,11417
+D3,Men's Indoor Track,track_indoor,men,student_athlete,2025,104,12103
+D3,Men's Indoor Track,track_indoor,men,student_athlete,2026,116,12425
+D3,Men's Lacrosse,lacrosse,men,student_athlete,2022,48,8997
+D3,Men's Lacrosse,lacrosse,men,student_athlete,2023,86,8933
+D3,Men's Lacrosse,lacrosse,men,student_athlete,2024,73,9001
+D3,Men's Lacrosse,lacrosse,men,student_athlete,2025,74,9147
+D3,Men's Lacrosse,lacrosse,men,student_athlete,2026,62,8970
+D3,Men's Outdoor Track,track_outdoor,men,student_athlete,2022,86,10740
+D3,Men's Outdoor Track,track_outdoor,men,student_athlete,2023,98,11295
+D3,Men's Outdoor Track,track_outdoor,men,student_athlete,2024,100,11869
+D3,Men's Outdoor Track,track_outdoor,men,student_athlete,2025,116,12567
+D3,Men's Outdoor Track,track_outdoor,men,student_athlete,2026,115,13025
+D3,Men's Rifle,,men,student_athlete,2022,0,6
+D3,Men's Rifle,,men,student_athlete,2023,1,16
+D3,Men's Rifle,,men,student_athlete,2024,2,21
+D3,Men's Rifle,,men,student_athlete,2025,2,18
+D3,Men's Rifle,,men,student_athlete,2026,2,21
+D3,Men's Skiing,,men,student_athlete,2022,3,215
+D3,Men's Skiing,,men,student_athlete,2023,7,225
+D3,Men's Skiing,,men,student_athlete,2024,2,213
+D3,Men's Skiing,,men,student_athlete,2025,11,227
+D3,Men's Skiing,,men,student_athlete,2026,16,216
+D3,Men's Soccer,soccer,men,student_athlete,2022,606,13092
+D3,Men's Soccer,soccer,men,student_athlete,2023,643,13128
+D3,Men's Soccer,soccer,men,student_athlete,2024,661,13072
+D3,Men's Soccer,soccer,men,student_athlete,2025,633,13511
+D3,Men's Soccer,soccer,men,student_athlete,2026,750,13198
+D3,Men's Swimming,swimming,men,student_athlete,2022,71,4465
+D3,Men's Swimming,swimming,men,student_athlete,2023,89,4313
+D3,Men's Swimming,swimming,men,student_athlete,2024,82,4331
+D3,Men's Swimming,swimming,men,student_athlete,2025,99,4414
+D3,Men's Swimming,swimming,men,student_athlete,2026,95,4264
+D3,Men's Tennis,tennis,men,student_athlete,2022,236,3323
+D3,Men's Tennis,tennis,men,student_athlete,2023,276,3430
+D3,Men's Tennis,tennis,men,student_athlete,2024,306,3406
+D3,Men's Tennis,tennis,men,student_athlete,2025,330,3378
+D3,Men's Tennis,tennis,men,student_athlete,2026,394,3379
+D3,Men's Volleyball,,men,student_athlete,2022,17,1648
+D3,Men's Volleyball,,men,student_athlete,2023,17,1776
+D3,Men's Volleyball,,men,student_athlete,2024,23,1932
+D3,Men's Volleyball,,men,student_athlete,2025,16,2110
+D3,Men's Volleyball,,men,student_athlete,2026,23,2159
+D3,Men's Water Polo,,men,student_athlete,2022,7,301
+D3,Men's Water Polo,,men,student_athlete,2023,4,295
+D3,Men's Water Polo,,men,student_athlete,2024,4,321
+D3,Men's Water Polo,,men,student_athlete,2025,17,350
+D3,Men's Water Polo,,men,student_athlete,2026,2,360
+D3,Men's Wrestling,wrestling,men,student_athlete,2022,3,3457
+D3,Men's Wrestling,wrestling,men,student_athlete,2023,7,3456
+D3,Men's Wrestling,wrestling,men,student_athlete,2024,5,3674
+D3,Men's Wrestling,wrestling,men,student_athlete,2025,8,3815
+D3,Men's Wrestling,wrestling,men,student_athlete,2026,10,4029
+D3,Women's Acrobat and Tumbling,,women,student_athlete,2022,0,156
+D3,Women's Acrobat and Tumbling,,women,student_athlete,2023,1,147
+D3,Women's Acrobat and Tumbling,,women,student_athlete,2024,0,184
+D3,Women's Acrobat and Tumbling,,women,student_athlete,2025,0,205
+D3,Women's Acrobat and Tumbling,,women,student_athlete,2026,0,175
+D3,Women's Basketball,basketball,women,student_athlete,2022,26,6752
+D3,Women's Basketball,basketball,women,student_athlete,2023,38,6682
+D3,Women's Basketball,basketball,women,student_athlete,2024,41,6642
+D3,Women's Basketball,basketball,women,student_athlete,2025,49,6693
+D3,Women's Basketball,basketball,women,student_athlete,2026,48,6534
+D3,Women's Beach Volleyball,,women,student_athlete,2022,0,88
+D3,Women's Beach Volleyball,,women,student_athlete,2023,0,125
+D3,Women's Beach Volleyball,,women,student_athlete,2024,0,127
+D3,Women's Beach Volleyball,,women,student_athlete,2025,0,167
+D3,Women's Beach Volleyball,,women,student_athlete,2026,0,185
+D3,Women's Bowling,,women,student_athlete,2022,0,223
+D3,Women's Bowling,,women,student_athlete,2023,0,199
+D3,Women's Bowling,,women,student_athlete,2024,1,207
+D3,Women's Bowling,,women,student_athlete,2025,0,174
+D3,Women's Bowling,,women,student_athlete,2026,0,166
+D3,Women's Cross Country,,women,student_athlete,2022,42,5260
+D3,Women's Cross Country,,women,student_athlete,2023,37,5029
+D3,Women's Cross Country,,women,student_athlete,2024,33,5072
+D3,Women's Cross Country,,women,student_athlete,2025,30,5200
+D3,Women's Cross Country,,women,student_athlete,2026,25,5154
+D3,Women's Equestrian,,women,student_athlete,2022,4,585
+D3,Women's Equestrian,,women,student_athlete,2023,15,681
+D3,Women's Equestrian,,women,student_athlete,2024,13,639
+D3,Women's Equestrian,,women,student_athlete,2025,15,593
+D3,Women's Equestrian,,women,student_athlete,2026,11,508
+D3,Women's Fencing,fencing,women,student_athlete,2022,6,241
+D3,Women's Fencing,fencing,women,student_athlete,2023,9,251
+D3,Women's Fencing,fencing,women,student_athlete,2024,8,257
+D3,Women's Fencing,fencing,women,student_athlete,2025,10,268
+D3,Women's Fencing,fencing,women,student_athlete,2026,17,262
+D3,Women's Field Hockey,,women,student_athlete,2022,16,3684
+D3,Women's Field Hockey,,women,student_athlete,2023,40,3542
+D3,Women's Field Hockey,,women,student_athlete,2024,37,3580
+D3,Women's Field Hockey,,women,student_athlete,2025,25,3678
+D3,Women's Field Hockey,,women,student_athlete,2026,37,3556
+D3,Women's Golf,golf,women,student_athlete,2022,21,1829
+D3,Women's Golf,golf,women,student_athlete,2023,27,1828
+D3,Women's Golf,golf,women,student_athlete,2024,46,1938
+D3,Women's Golf,golf,women,student_athlete,2025,52,1940
+D3,Women's Golf,golf,women,student_athlete,2026,51,1929
+D3,Women's Gymnastics,gymnastics,women,student_athlete,2022,4,315
+D3,Women's Gymnastics,gymnastics,women,student_athlete,2023,2,314
+D3,Women's Gymnastics,gymnastics,women,student_athlete,2024,0,365
+D3,Women's Gymnastics,gymnastics,women,student_athlete,2025,4,382
+D3,Women's Gymnastics,gymnastics,women,student_athlete,2026,5,404
+D3,Women's Ice Hockey,ice_hockey,women,student_athlete,2022,142,1937
+D3,Women's Ice Hockey,ice_hockey,women,student_athlete,2023,161,1963
+D3,Women's Ice Hockey,ice_hockey,women,student_athlete,2024,168,2019
+D3,Women's Ice Hockey,ice_hockey,women,student_athlete,2025,200,2124
+D3,Women's Ice Hockey,ice_hockey,women,student_athlete,2026,206,2098
+D3,Women's Indoor Track,track_indoor,women,student_athlete,2022,49,8813
+D3,Women's Indoor Track,track_indoor,women,student_athlete,2023,66,9124
+D3,Women's Indoor Track,track_indoor,women,student_athlete,2024,77,9255
+D3,Women's Indoor Track,track_indoor,women,student_athlete,2025,85,9926
+D3,Women's Indoor Track,track_indoor,women,student_athlete,2026,62,9926
+D3,Women's Lacrosse,lacrosse,women,student_athlete,2022,27,6315
+D3,Women's Lacrosse,lacrosse,women,student_athlete,2023,32,6230
+D3,Women's Lacrosse,lacrosse,women,student_athlete,2024,19,6279
+D3,Women's Lacrosse,lacrosse,women,student_athlete,2025,24,6333
+D3,Women's Lacrosse,lacrosse,women,student_athlete,2026,31,6326
+D3,Women's Outdoor Track,track_outdoor,women,student_athlete,2022,50,9410
+D3,Women's Outdoor Track,track_outdoor,women,student_athlete,2023,69,9694
+D3,Women's Outdoor Track,track_outdoor,women,student_athlete,2024,83,9785
+D3,Women's Outdoor Track,track_outdoor,women,student_athlete,2025,87,10431
+D3,Women's Outdoor Track,track_outdoor,women,student_athlete,2026,65,10573
+D3,Women's Rifle,,women,student_athlete,2025,0,7
+D3,Women's Rowing,rowing,women,student_athlete,2022,13,1317
+D3,Women's Rowing,rowing,women,student_athlete,2023,15,1232
+D3,Women's Rowing,rowing,women,student_athlete,2024,9,1190
+D3,Women's Rowing,rowing,women,student_athlete,2025,16,1222
+D3,Women's Rowing,rowing,women,student_athlete,2026,24,1212
+D3,Women's Rugby,,women,student_athlete,2022,4,192
+D3,Women's Rugby,,women,student_athlete,2023,7,187
+D3,Women's Rugby,,women,student_athlete,2024,3,165
+D3,Women's Rugby,,women,student_athlete,2025,3,183
+D3,Women's Rugby,,women,student_athlete,2026,5,196
+D3,Women's Skiing,,women,student_athlete,2022,7,189
+D3,Women's Skiing,,women,student_athlete,2023,11,197
+D3,Women's Skiing,,women,student_athlete,2024,5,191
+D3,Women's Skiing,,women,student_athlete,2025,14,213
+D3,Women's Skiing,,women,student_athlete,2026,18,201
+D3,Women's Soccer,soccer,women,student_athlete,2022,84,11607
+D3,Women's Soccer,soccer,women,student_athlete,2023,102,11385
+D3,Women's Soccer,soccer,women,student_athlete,2024,111,11359
+D3,Women's Soccer,soccer,women,student_athlete,2025,115,11598
+D3,Women's Soccer,soccer,women,student_athlete,2026,101,11418
+D3,Women's Softball,softball,women,student_athlete,2022,19,8291
+D3,Women's Softball,softball,women,student_athlete,2023,29,8371
+D3,Women's Softball,softball,women,student_athlete,2024,21,8463
+D3,Women's Softball,softball,women,student_athlete,2025,14,8378
+D3,Women's Softball,softball,women,student_athlete,2026,16,8407
+D3,Women's Stunt,,women,student_athlete,2023,0,21
+D3,Women's Stunt,,women,student_athlete,2024,0,100
+D3,Women's Stunt,,women,student_athlete,2025,0,258
+D3,Women's Stunt,,women,student_athlete,2026,1,317
+D3,Women's Swimming,swimming,women,student_athlete,2022,29,5445
+D3,Women's Swimming,swimming,women,student_athlete,2023,54,5073
+D3,Women's Swimming,swimming,women,student_athlete,2024,61,4918
+D3,Women's Swimming,swimming,women,student_athlete,2025,68,4993
+D3,Women's Swimming,swimming,women,student_athlete,2026,66,4754
+D3,Women's Tennis,tennis,women,student_athlete,2022,121,3589
+D3,Women's Tennis,tennis,women,student_athlete,2023,154,3507
+D3,Women's Tennis,tennis,women,student_athlete,2024,153,3503
+D3,Women's Tennis,tennis,women,student_athlete,2025,159,3442
+D3,Women's Tennis,tennis,women,student_athlete,2026,172,3371
+D3,Women's Triathlon,,women,student_athlete,2022,0,74
+D3,Women's Triathlon,,women,student_athlete,2023,0,69
+D3,Women's Triathlon,,women,student_athlete,2024,0,69
+D3,Women's Triathlon,,women,student_athlete,2025,0,90
+D3,Women's Triathlon,,women,student_athlete,2026,0,84
+D3,Women's Volleyball,volleyball,women,student_athlete,2022,34,7372
+D3,Women's Volleyball,volleyball,women,student_athlete,2023,42,7392
+D3,Women's Volleyball,volleyball,women,student_athlete,2024,46,7441
+D3,Women's Volleyball,volleyball,women,student_athlete,2025,46,7601
+D3,Women's Volleyball,volleyball,women,student_athlete,2026,62,7570
+D3,Women's Water Polo,,women,student_athlete,2022,8,322
+D3,Women's Water Polo,,women,student_athlete,2023,5,296
+D3,Women's Water Polo,,women,student_athlete,2024,0,306
+D3,Women's Water Polo,,women,student_athlete,2025,2,314
+D3,Women's Water Polo,,women,student_athlete,2026,1,312
+D3,Women's Wrestling,,women,student_athlete,2022,1,232
+D3,Women's Wrestling,,women,student_athlete,2023,4,358
+D3,Women's Wrestling,,women,student_athlete,2024,2,577
+D3,Women's Wrestling,,women,student_athlete,2025,3,865
+D3,Women's Wrestling,,women,student_athlete,2026,1,1107

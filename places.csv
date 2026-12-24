@@ -1,0 +1,618 @@
+name,reading
+ab,foreign
+ae,foreign
+afghanistan,foreign
+ak,us
+al,us
+ala,us
+alabama,us
+alas,us
+alaska,us
+alb,foreign
+albania,foreign
+alberta,foreign
+albertacanada,foreign
+algeria,foreign
+alta,foreign
+america samoa,us
+american samoa,us
+and tobago,foreign
+andorra,foreign
+angola,foreign
+anguilla,foreign
+antigua,foreign
+antigua & barbuda,foreign
+antigua and barbuda,foreign
+ar,us
+arg,foreign
+argentina,foreign
+ari,us
+ariz,us
+arizona,us
+arizonia,us
+ark,us
+arkansas,us
+armenia,foreign
+aruba,foreign
+ashanti region,foreign
+au,foreign
+aus,foreign
+austraila,foreign
+austrailia,foreign
+australia,foreign
+austria,foreign
+az,us
+azerbaijan,foreign
+b c,foreign
+badenwurttemberg,foreign
+bahamas,foreign
+bahrain,foreign
+bangladesh,foreign
+barbados,foreign
+barcelona,foreign
+basque country,foreign
+bc,foreign
+belarus,foreign
+belgium,foreign
+belguim,foreign
+belize,foreign
+benin,foreign
+bermuda,foreign
+bhutan,foreign
+bolivia,foreign
+bonaire,foreign
+bosnia,foreign
+bosnia & herzegovina,foreign
+bosnia and herzegovina,foreign
+botswana,foreign
+br,foreign
+brasil,foreign
+brazil,foreign
+bremuda,foreign
+british colombia,foreign
+british columbia,foreign
+british virgin islands,foreign
+british virginia islands,foreign
+britishcolumbia,foreign
+bronx,us
+brooklyn,us
+brunei,foreign
+brussels,foreign
+budapest,foreign
+buenos aires,foreign
+bulgaria,foreign
+burkina faso,foreign
+burundi,foreign
+bvi,foreign
+ca,us
+cailf,us
+cairo,foreign
+calf,us
+calfornia,us
+cali,us
+calif,us
+california,us
+cambodia,foreign
+cameroon,foreign
+can,foreign
+canada,foreign
+canary islands,foreign
+cape verde,foreign
+cayman islands,foreign
+central african republic,foreign
+chad,foreign
+channel islands,foreign
+chile,foreign
+china,foreign
+cn,foreign
+co,us
+colo,us
+colombia,foreign
+color,us
+colorado,us
+comoros,foreign
+congo,foreign
+congo drc,foreign
+conn,us
+connecticut,us
+cook islands,foreign
+costa rica,foreign
+cote divoire,foreign
+cote dlvoire,foreign
+croatia,foreign
+ct,us
+cuba,foreign
+curacao,foreign
+cyprus,foreign
+czech,foreign
+czech repbulic,foreign
+czech republic,foreign
+czechia,foreign
+d r congo,foreign
+dc,us
+de,us
+del,us
+delaware,us
+democratic republic of congo,foreign
+democratic republic of the congo,foreign
+denmark,foreign
+deutschland,foreign
+district of columbia,us
+djibouti,foreign
+domincan republic,foreign
+domincian republic,foreign
+dominica,foreign
+dominican rep,foreign
+dominican republic,foreign
+dominican republic of the congo,foreign
+dominicanrepublic,foreign
+domonica,foreign
+dr,foreign
+dr congo,foreign
+dr of the congo,foreign
+drc,foreign
+dubai,foreign
+east timor,foreign
+ecuador,foreign
+ecudaor,foreign
+egypt,foreign
+el salvador,foreign
+eng,foreign
+england,foreign
+eritrea,foreign
+esp,foreign
+espana,foreign
+estonia,foreign
+eswatini,foreign
+ethiopia,foreign
+faroe islands,foreign
+fiji,foreign
+fin,foreign
+finland,foreign
+fl,us
+fla,us
+flo,us
+flor,us
+florida,us
+fra,foreign
+france,foreign
+french guiana,foreign
+french polynesia,foreign
+funchal,foreign
+ga,us
+gabon,foreign
+gambia,foreign
+gbr,foreign
+georgia,us
+ger,foreign
+germany,foreign
+ghana,foreign
+gibraltar,foreign
+grand bahama,foreign
+grand cayman,foreign
+great britain,foreign
+great britian,foreign
+greece,foreign
+greenland,foreign
+grenada,foreign
+guadeloupe,foreign
+guam,us
+guatemala,foreign
+guernsey,foreign
+guinea,foreign
+guyana,foreign
+haiti,foreign
+haw,us
+hawaii,us
+hi,us
+holland,foreign
+honduras,foreign
+hong kong,foreign
+honolulu,us
+hun,foreign
+hungary,foreign
+ia,us
+iceland,foreign
+id,us
+ida,us
+idaho,us
+iill,us
+il,us
+iledefrance,foreign
+ill,us
+illi,us
+illinois,us
+illl,us
+illnois,us
+in,us
+ind,us
+indi,us
+india,foreign
+indiana,us
+indianapolis,us
+indonesia,foreign
+iow,us
+iowa,us
+iran,foreign
+iraq,foreign
+ireland,foreign
+isle of man,foreign
+israel,foreign
+isreal,foreign
+istanbul,foreign
+italy,foreign
+itlay,foreign
+ivory coast,foreign
+ja,foreign
+jaimaica,foreign
+jam,foreign
+jamacia,foreign
+jamaica,foreign
+jamiaica,foreign
+japan,foreign
+jordan,foreign
+kaiserslautern,foreign
+kan,us
+kans,us
+kansas,us
+kapsabet,foreign
+kaz,foreign
+kazakhstan,foreign
+kentucky,us
+kenya,foreign
+kiribati,foreign
+korea,foreign
+kosova,foreign
+kosovo,foreign
+ks,us
+kuwait,foreign
+ky,us
+kyrgyzstan,foreign
+la,us
+la canada,us
+laos,foreign
+lativa,foreign
+latvia,foreign
+lebanon,foreign
+lesotho,foreign
+liberia,foreign
+liechtenstein,foreign
+lithuania,foreign
+ljubljana,foreign
+long island,us
+lou,us
+louisiana,us
+lousiana,us
+luxembourg,foreign
+ma,us
+macedonia,foreign
+madagascar,foreign
+madrid,foreign
+maine,us
+malawi,foreign
+malaysia,foreign
+maldives,foreign
+mali,foreign
+malta,foreign
+manitoba,foreign
+marshall islands,foreign
+martinique,foreign
+maryland,us
+mass,us
+massachuetts,us
+massachusets,us
+massachusetts,us
+massachussetts,us
+mauritius,foreign
+mb,foreign
+md,us
+me,us
+mex,foreign
+mexico,foreign
+mexico city,foreign
+mi,us
+mich,us
+michgan,us
+michigan,us
+min,us
+minn,us
+minnesota,us
+miss,us
+mississippi,us
+mississppi,us
+missouri,us
+mn,us
+mo,us
+moldova,foreign
+monaco,foreign
+mongolia,foreign
+mont,us
+montana,us
+montenegro,foreign
+montreal,foreign
+montserrat,foreign
+morocco,foreign
+morrocco,foreign
+morroco,foreign
+moscow,foreign
+mozambique,foreign
+ms,us
+mt,us
+mx,foreign
+myanmar,foreign
+n dak,us
+n mex,us
+nambia,foreign
+namibia,foreign
+nauru,foreign
+nb,foreign
+nc,us
+nd,us
+ndak,us
+ne,us
+neb,us
+nebr,us
+nebraska,us
+nepal,foreign
+netherlands,foreign
+netherlands antilles,foreign
+nev,us
+nevada,us
+nevis,foreign
+new brunswick,foreign
+new caledonia,foreign
+new foundland,foreign
+new hampshire,us
+new jersey,us
+new mexico,us
+new south wales,foreign
+new york,us
+new zealand,foreign
+new zeeland,foreign
+new zeland,foreign
+newfoundland,foreign
+newfoundland and labrador,foreign
+nh,us
+nicaragua,foreign
+niger,foreign
+nigera,foreign
+nigeria,foreign
+nj,us
+nl,foreign
+nm,us
+nmex,us
+noordbrabant,foreign
+north carolina,us
+north dakota,us
+north macedonia,foreign
+northern ireland,foreign
+northern mariana islands,us
+northwest territories,foreign
+norway,foreign
+nova scotia,foreign
+ns,foreign
+nunavut,foreign
+nv,us
+ny,us
+nyc,us
+nz,foreign
+oh,us
+ohio,us
+ok,us
+okla,us
+oklah,us
+oklahoma,us
+oman,foreign
+on,foreign
+ont,foreign
+ontario,foreign
+ontariocanada,foreign
+or,us
+ore,us
+oregon,us
+pa,us
+pakistan,foreign
+palau,foreign
+palestine,foreign
+panama,foreign
+papua new guinea,foreign
+papua new guinnea,foreign
+paraguay,foreign
+pe,foreign
+pei,foreign
+penn,us
+penna,us
+pennsylvania,us
+perak,foreign
+peru,foreign
+philippines,foreign
+phillipines,foreign
+poland,foreign
+port of spain,foreign
+portugal,foreign
+pr,us
+prague,foreign
+prince edward island,foreign
+puerto rice,us
+puerto rico,us
+qatar,foreign
+qc,foreign
+que,foreign
+quebec,foreign
+queens,us
+queensland,foreign
+rep south africa,foreign
+republic of georgia,foreign
+republic of korea,foreign
+republic of south africa,foreign
+reunion,foreign
+rhode island,us
+ri,us
+romania,foreign
+rsa,foreign
+russia,foreign
+russian federation,foreign
+rwanda,foreign
+s dak,us
+saarland,foreign
+saint kitts and nevis,foreign
+saint lucia,foreign
+saint martin,foreign
+saint vincent,foreign
+saint vincent and the grenadines,foreign
+saipan,us
+samoa,foreign
+san marino,foreign
+santiago de chile,foreign
+santo domingo,foreign
+sao paulo,foreign
+sask,foreign
+saskatchewan,foreign
+saudi arabia,foreign
+sc,us
+scotland,foreign
+scottland,foreign
+sd,us
+sdak,us
+senegal,foreign
+serbia,foreign
+seychelles,foreign
+sierra leone,foreign
+singapore,foreign
+sint eustatius,foreign
+sint maarten,foreign
+sk,foreign
+slovak republic,foreign
+slovakia,foreign
+slovenia,foreign
+solomon islands,foreign
+somalia,foreign
+south africa,foreign
+south aftrica,foreign
+south austrailia,foreign
+south australia,foreign
+south carolina,us
+south dakota,us
+south korea,foreign
+south sudan,foreign
+spain,foreign
+sri lanka,foreign
+st croix,us
+st kitts,foreign
+st kitts & nevis,foreign
+st lucia,foreign
+st maarten,foreign
+st thomas,us
+st vincent,foreign
+st vincent & grenadines,foreign
+st vincent & the grenadines,foreign
+st vincent and the grenadines,foreign
+stlucia,foreign
+stockholm,foreign
+sudan,foreign
+suriname,foreign
+svk,foreign
+swe,foreign
+sweden,foreign
+sweeden,foreign
+switzerland,foreign
+syria,foreign
+taiwain,foreign
+taiwan,foreign
+tajikistan,foreign
+tallinn,foreign
+tanzania,foreign
+tasmania,foreign
+ten,us
+tenn,us
+tennesee,us
+tennessee,us
+tex,us
+texa,us
+texas,us
+thailand,foreign
+the bahamas,foreign
+the gambia,foreign
+the netherlands,foreign
+tibet,foreign
+tn,us
+tobago,foreign
+togo,foreign
+togolese republic,foreign
+tokyo,foreign
+tonga,foreign
+toronto,foreign
+trinadad & tobago,foreign
+trinadad and tobago,foreign
+trinidad,foreign
+trinidad & tabago,foreign
+trinidad & tobago,foreign
+trinidad and tobago,foreign
+trinidad and tobego,foreign
+trinidad and trobago,foreign
+tto,foreign
+tunisia,foreign
+turkey,foreign
+turkiye,foreign
+turkmenistan,foreign
+turks & caicos,foreign
+turks and caicos islands,foreign
+tx,us
+uae,foreign
+uganda,foreign
+uk,foreign
+ukraine,foreign
+united arab emirates,foreign
+united kingdom,foreign
+united kingdon,foreign
+united states,us
+uruguay,foreign
+us,us
+us virgin islands,us
+usa,us
+usvi,us
+ut,us
+utah,us
+uzbekistan,foreign
+va,us
+vanuatu,foreign
+vatican city,foreign
+venezuala,foreign
+venezuela,foreign
+vermont,us
+vietnam,foreign
+vir,us
+virg,us
+virgina,us
+virginia,us
+volta region,foreign
+vorarlberg,foreign
+vt,us
+w va,us
+wa,us
+wales,foreign
+was,us
+wash,us
+washington,us
+washington dc,us
+west africa,foreign
+west virginia,us
+western australia,foreign
+wi,us
+wis,us
+wisc,us
+wisco,us
+wisconsin,us
+wv,us
+wva,us
+wy,us
+wyo,us
+wyoming,us
+yemen,foreign
+yucatan,foreign
+yukon,foreign
+yukon territory,foreign
+zambia,foreign
+zimbabwae,foreign
+zimbabwe,foreign
+zurich,foreign
